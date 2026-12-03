@@ -9,7 +9,7 @@ This is an online internship where I am assigned with 6 different tasks:
 - Interactive Dashboards and BI Visualizations
 - Executive Decision Report and Capstone Presentation<br><br>
 This will be my checklist of the project:<br>
-- [ ] KPI Dictionary and Data Quality Contract
+- [x] KPI Dictionary and Data Quality Contract
 - [ ] Data Ingestion, Cleaning, and Preprocessing with Pandas
 - [ ] EDA and Statistical Insights
 - [ ] Interactive Dashboards and BI Visualizations<br><br>
