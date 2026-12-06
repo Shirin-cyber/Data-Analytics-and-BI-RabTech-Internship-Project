@@ -10,7 +10,7 @@ This is an online internship where I am assigned with 6 different tasks:
 - Executive Decision Report and Capstone Presentation<br><br>
 This will be my checklist of the project:<br>
 - [x] KPI Dictionary and Data Quality Contract
-- [ ] Data Ingestion, Cleaning, and Preprocessing with Pandas
+- [x] Data Ingestion, Cleaning, and Preprocessing with Pandas
 - [ ] EDA and Statistical Insights
 - [ ] Interactive Dashboards and BI Visualizations<br><br>
 So this is m putting the best effort I can as a complete beginner in data analytics. Hoping for the best!!<br><br>
