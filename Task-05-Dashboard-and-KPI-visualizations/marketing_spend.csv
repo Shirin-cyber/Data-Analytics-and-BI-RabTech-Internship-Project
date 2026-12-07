@@ -1,0 +1,2101 @@
+﻿month,acquisition_channel,country,region,marketing_spend,new_customers
+2024-01-01,Paid Search,United States,North America,878.44,9
+2024-01-01,Paid Search,Canada,North America,94.28,1
+2024-01-01,Paid Search,United Kingdom,Europe,251.55,3
+2024-01-01,Paid Search,Germany,Europe,61.31,0
+2024-01-01,Paid Search,France,Europe,161.89,2
+2024-01-01,Paid Search,India,Asia Pacific,514.95,5
+2024-01-01,Paid Search,Australia,Asia Pacific,77.74,1
+2024-01-01,Paid Search,Brazil,Latin America,390.07,4
+2024-01-01,Paid Search,Japan,Asia Pacific,195.17,2
+2024-01-01,Paid Search,United Arab Emirates,Middle East,174.96,2
+2024-01-01,Paid Social,United States,North America,937.81,11
+2024-01-01,Paid Social,Canada,North America,390.22,4
+2024-01-01,Paid Social,United Kingdom,Europe,533.06,6
+2024-01-01,Paid Social,Germany,Europe,294.35,3
+2024-01-01,Paid Social,France,Europe,124.4,0
+2024-01-01,Paid Social,India,Asia Pacific,346.14,4
+2024-01-01,Paid Social,Australia,Asia Pacific,71.15,1
+2024-01-01,Paid Social,Brazil,Latin America,195.78,2
+2024-01-01,Paid Social,Japan,Asia Pacific,81.47,1
+2024-01-01,Paid Social,United Arab Emirates,Middle East,245.91,3
+2024-01-01,Organic Search,United States,North America,124.26,8
+2024-01-01,Organic Search,Canada,North America,0.0,0
+2024-01-01,Organic Search,United Kingdom,Europe,80.4,6
+2024-01-01,Organic Search,Germany,Europe,47.25,4
+2024-01-01,Organic Search,France,Europe,23.78,2
+2024-01-01,Organic Search,India,Asia Pacific,25.75,2
+2024-01-01,Organic Search,Australia,Asia Pacific,21.55,2
+2024-01-01,Organic Search,Brazil,Latin America,26.85,2
+2024-01-01,Organic Search,Japan,Asia Pacific,22.58,2
+2024-01-01,Organic Search,United Arab Emirates,Middle East,12.17,1
+2024-01-01,Email,United States,North America,47.78,3
+2024-01-01,Email,Canada,North America,27.99,2
+2024-01-01,Email,United Kingdom,Europe,16.06,1
+2024-01-01,Email,Germany,Europe,18.09,1
+2024-01-01,Email,France,Europe,0.0,0
+2024-01-01,Email,India,Asia Pacific,17.78,1
+2024-01-01,Email,Australia,Asia Pacific,0.0,0
+2024-01-01,Email,Brazil,Latin America,17.84,1
+2024-01-01,Email,Japan,Asia Pacific,0.0,0
+2024-01-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-01-01,Referral,United States,North America,26.73,1
+2024-01-01,Referral,Canada,North America,0.0,0
+2024-01-01,Referral,United Kingdom,Europe,0.0,0
+2024-01-01,Referral,Germany,Europe,0.0,0
+2024-01-01,Referral,France,Europe,0.0,0
+2024-01-01,Referral,India,Asia Pacific,0.0,0
+2024-01-01,Referral,Australia,Asia Pacific,26.97,1
+2024-01-01,Referral,Brazil,Latin America,0.0,0
+2024-01-01,Referral,Japan,Asia Pacific,31.62,1
+2024-01-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-01-01,Affiliate,United States,North America,278.45,5
+2024-01-01,Affiliate,Canada,North America,165.58,3
+2024-01-01,Affiliate,United Kingdom,Europe,25.73,0
+2024-01-01,Affiliate,Germany,Europe,59.77,1
+2024-01-01,Affiliate,France,Europe,78.3,0
+2024-01-01,Affiliate,India,Asia Pacific,196.82,3
+2024-01-01,Affiliate,Australia,Asia Pacific,52.3,1
+2024-01-01,Affiliate,Brazil,Latin America,67.13,1
+2024-01-01,Affiliate,Japan,Asia Pacific,110.88,2
+2024-01-01,Affiliate,United Arab Emirates,Middle East,45.97,0
+2024-02-01,Paid Search,United States,North America,1321.87,15
+2024-02-01,Paid Search,Canada,North America,250.64,3
+2024-02-01,Paid Search,United Kingdom,Europe,494.73,5
+2024-02-01,Paid Search,Germany,Europe,309.85,3
+2024-02-01,Paid Search,France,Europe,100.38,1
+2024-02-01,Paid Search,India,Asia Pacific,300.33,3
+2024-02-01,Paid Search,Australia,Asia Pacific,55.95,0
+2024-02-01,Paid Search,Brazil,Latin America,111.85,1
+2024-02-01,Paid Search,Japan,Asia Pacific,132.99,0
+2024-02-01,Paid Search,United Arab Emirates,Middle East,146.97,2
+2024-02-01,Paid Social,United States,North America,1171.29,14
+2024-02-01,Paid Social,Canada,North America,136.93,0
+2024-02-01,Paid Social,United Kingdom,Europe,21.96,0
+2024-02-01,Paid Social,Germany,Europe,258.35,3
+2024-02-01,Paid Social,France,Europe,83.48,1
+2024-02-01,Paid Social,India,Asia Pacific,460.42,5
+2024-02-01,Paid Social,Australia,Asia Pacific,178.2,2
+2024-02-01,Paid Social,Brazil,Latin America,336.77,4
+2024-02-01,Paid Social,Japan,Asia Pacific,78.36,0
+2024-02-01,Paid Social,United Arab Emirates,Middle East,25.4,0
+2024-02-01,Organic Search,United States,North America,100.53,8
+2024-02-01,Organic Search,Canada,North America,0.0,0
+2024-02-01,Organic Search,United Kingdom,Europe,24.39,2
+2024-02-01,Organic Search,Germany,Europe,12.51,1
+2024-02-01,Organic Search,France,Europe,10.35,1
+2024-02-01,Organic Search,India,Asia Pacific,13.28,1
+2024-02-01,Organic Search,Australia,Asia Pacific,13.36,1
+2024-02-01,Organic Search,Brazil,Latin America,0.0,0
+2024-02-01,Organic Search,Japan,Asia Pacific,9.59,1
+2024-02-01,Organic Search,United Arab Emirates,Middle East,0.0,0
+2024-02-01,Email,United States,North America,70.67,4
+2024-02-01,Email,Canada,North America,0.0,0
+2024-02-01,Email,United Kingdom,Europe,31.55,2
+2024-02-01,Email,Germany,Europe,0.0,0
+2024-02-01,Email,France,Europe,0.0,0
+2024-02-01,Email,India,Asia Pacific,0.0,0
+2024-02-01,Email,Australia,Asia Pacific,0.0,0
+2024-02-01,Email,Brazil,Latin America,0.0,0
+2024-02-01,Email,Japan,Asia Pacific,0.0,0
+2024-02-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-02-01,Referral,United States,North America,79.63,3
+2024-02-01,Referral,Canada,North America,56.18,2
+2024-02-01,Referral,United Kingdom,Europe,28.96,1
+2024-02-01,Referral,Germany,Europe,0.0,0
+2024-02-01,Referral,France,Europe,28.84,1
+2024-02-01,Referral,India,Asia Pacific,48.98,2
+2024-02-01,Referral,Australia,Asia Pacific,0.0,0
+2024-02-01,Referral,Brazil,Latin America,0.0,0
+2024-02-01,Referral,Japan,Asia Pacific,24.49,1
+2024-02-01,Referral,United Arab Emirates,Middle East,26.23,1
+2024-02-01,Affiliate,United States,North America,401.58,7
+2024-02-01,Affiliate,Canada,North America,61.22,1
+2024-02-01,Affiliate,United Kingdom,Europe,246.52,4
+2024-02-01,Affiliate,Germany,Europe,183.1,3
+2024-02-01,Affiliate,France,Europe,161.07,3
+2024-02-01,Affiliate,India,Asia Pacific,20.05,0
+2024-02-01,Affiliate,Australia,Asia Pacific,52.61,1
+2024-02-01,Affiliate,Brazil,Latin America,54.22,1
+2024-02-01,Affiliate,Japan,Asia Pacific,114.62,2
+2024-02-01,Affiliate,United Arab Emirates,Middle East,131.71,0
+2024-03-01,Paid Search,United States,North America,1425.92,13
+2024-03-01,Paid Search,Canada,North America,745.09,8
+2024-03-01,Paid Search,United Kingdom,Europe,208.04,2
+2024-03-01,Paid Search,Germany,Europe,255.9,3
+2024-03-01,Paid Search,France,Europe,207.55,2
+2024-03-01,Paid Search,India,Asia Pacific,698.22,7
+2024-03-01,Paid Search,Australia,Asia Pacific,165.85,2
+2024-03-01,Paid Search,Brazil,Latin America,275.83,3
+2024-03-01,Paid Search,Japan,Asia Pacific,112.33,1
+2024-03-01,Paid Search,United Arab Emirates,Middle East,79.15,1
+2024-03-01,Paid Social,United States,North America,1043.28,12
+2024-03-01,Paid Social,Canada,North America,406.89,5
+2024-03-01,Paid Social,United Kingdom,Europe,399.15,5
+2024-03-01,Paid Social,Germany,Europe,172.89,2
+2024-03-01,Paid Social,France,Europe,48.12,0
+2024-03-01,Paid Social,India,Asia Pacific,334.47,4
+2024-03-01,Paid Social,Australia,Asia Pacific,167.39,2
+2024-03-01,Paid Social,Brazil,Latin America,151.61,2
+2024-03-01,Paid Social,Japan,Asia Pacific,275.65,3
+2024-03-01,Paid Social,United Arab Emirates,Middle East,149.48,0
+2024-03-01,Organic Search,United States,North America,107.4,9
+2024-03-01,Organic Search,Canada,North America,12.52,1
+2024-03-01,Organic Search,United Kingdom,Europe,11.6,1
+2024-03-01,Organic Search,Germany,Europe,82.0,6
+2024-03-01,Organic Search,France,Europe,0.0,0
+2024-03-01,Organic Search,India,Asia Pacific,25.66,2
+2024-03-01,Organic Search,Australia,Asia Pacific,11.28,1
+2024-03-01,Organic Search,Brazil,Latin America,25.67,2
+2024-03-01,Organic Search,Japan,Asia Pacific,13.0,1
+2024-03-01,Organic Search,United Arab Emirates,Middle East,22.89,2
+2024-03-01,Email,United States,North America,44.28,3
+2024-03-01,Email,Canada,North America,0.0,0
+2024-03-01,Email,United Kingdom,Europe,0.0,0
+2024-03-01,Email,Germany,Europe,0.0,0
+2024-03-01,Email,France,Europe,0.0,0
+2024-03-01,Email,India,Asia Pacific,17.01,1
+2024-03-01,Email,Australia,Asia Pacific,0.0,0
+2024-03-01,Email,Brazil,Latin America,0.0,0
+2024-03-01,Email,Japan,Asia Pacific,0.0,0
+2024-03-01,Email,United Arab Emirates,Middle East,15.75,1
+2024-03-01,Referral,United States,North America,79.11,3
+2024-03-01,Referral,Canada,North America,25.0,1
+2024-03-01,Referral,United Kingdom,Europe,54.31,2
+2024-03-01,Referral,Germany,Europe,0.0,0
+2024-03-01,Referral,France,Europe,53.96,2
+2024-03-01,Referral,India,Asia Pacific,29.83,1
+2024-03-01,Referral,Australia,Asia Pacific,106.01,4
+2024-03-01,Referral,Brazil,Latin America,0.0,0
+2024-03-01,Referral,Japan,Asia Pacific,0.0,0
+2024-03-01,Referral,United Arab Emirates,Middle East,30.17,1
+2024-03-01,Affiliate,United States,North America,186.03,4
+2024-03-01,Affiliate,Canada,North America,61.54,1
+2024-03-01,Affiliate,United Kingdom,Europe,126.61,2
+2024-03-01,Affiliate,Germany,Europe,78.04,0
+2024-03-01,Affiliate,France,Europe,117.5,0
+2024-03-01,Affiliate,India,Asia Pacific,122.07,2
+2024-03-01,Affiliate,Australia,Asia Pacific,53.01,1
+2024-03-01,Affiliate,Brazil,Latin America,130.21,2
+2024-03-01,Affiliate,Japan,Asia Pacific,119.7,2
+2024-03-01,Affiliate,United Arab Emirates,Middle East,120.97,2
+2024-04-01,Paid Search,United States,North America,1301.17,13
+2024-04-01,Paid Search,Canada,North America,280.48,3
+2024-04-01,Paid Search,United Kingdom,Europe,794.49,8
+2024-04-01,Paid Search,Germany,Europe,116.08,1
+2024-04-01,Paid Search,France,Europe,284.76,3
+2024-04-01,Paid Search,India,Asia Pacific,673.56,6
+2024-04-01,Paid Search,Australia,Asia Pacific,361.23,4
+2024-04-01,Paid Search,Brazil,Latin America,30.17,0
+2024-04-01,Paid Search,Japan,Asia Pacific,504.04,5
+2024-04-01,Paid Search,United Arab Emirates,Middle East,138.71,0
+2024-04-01,Paid Social,United States,North America,1480.05,16
+2024-04-01,Paid Social,Canada,North America,81.38,0
+2024-04-01,Paid Social,United Kingdom,Europe,81.13,1
+2024-04-01,Paid Social,Germany,Europe,78.56,1
+2024-04-01,Paid Social,France,Europe,246.56,3
+2024-04-01,Paid Social,India,Asia Pacific,613.66,6
+2024-04-01,Paid Social,Australia,Asia Pacific,445.92,5
+2024-04-01,Paid Social,Brazil,Latin America,86.45,1
+2024-04-01,Paid Social,Japan,Asia Pacific,200.87,2
+2024-04-01,Paid Social,United Arab Emirates,Middle East,124.73,0
+2024-04-01,Organic Search,United States,North America,191.64,15
+2024-04-01,Organic Search,Canada,North America,0.0,0
+2024-04-01,Organic Search,United Kingdom,Europe,24.86,2
+2024-04-01,Organic Search,Germany,Europe,33.48,3
+2024-04-01,Organic Search,France,Europe,25.29,2
+2024-04-01,Organic Search,India,Asia Pacific,22.25,2
+2024-04-01,Organic Search,Australia,Asia Pacific,11.17,1
+2024-04-01,Organic Search,Brazil,Latin America,23.16,2
+2024-04-01,Organic Search,Japan,Asia Pacific,0.0,0
+2024-04-01,Organic Search,United Arab Emirates,Middle East,12.78,1
+2024-04-01,Email,United States,North America,61.35,3
+2024-04-01,Email,Canada,North America,18.47,1
+2024-04-01,Email,United Kingdom,Europe,0.0,0
+2024-04-01,Email,Germany,Europe,53.95,3
+2024-04-01,Email,France,Europe,36.17,2
+2024-04-01,Email,India,Asia Pacific,44.16,3
+2024-04-01,Email,Australia,Asia Pacific,38.6,2
+2024-04-01,Email,Brazil,Latin America,19.93,1
+2024-04-01,Email,Japan,Asia Pacific,0.0,0
+2024-04-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-04-01,Referral,United States,North America,163.18,5
+2024-04-01,Referral,Canada,North America,0.0,0
+2024-04-01,Referral,United Kingdom,Europe,30.25,1
+2024-04-01,Referral,Germany,Europe,55.91,2
+2024-04-01,Referral,France,Europe,28.71,1
+2024-04-01,Referral,India,Asia Pacific,0.0,0
+2024-04-01,Referral,Australia,Asia Pacific,32.64,1
+2024-04-01,Referral,Brazil,Latin America,0.0,0
+2024-04-01,Referral,Japan,Asia Pacific,0.0,0
+2024-04-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-04-01,Affiliate,United States,North America,669.49,10
+2024-04-01,Affiliate,Canada,North America,58.99,1
+2024-04-01,Affiliate,United Kingdom,Europe,63.12,1
+2024-04-01,Affiliate,Germany,Europe,301.91,5
+2024-04-01,Affiliate,France,Europe,63.72,1
+2024-04-01,Affiliate,India,Asia Pacific,185.69,3
+2024-04-01,Affiliate,Australia,Asia Pacific,120.8,2
+2024-04-01,Affiliate,Brazil,Latin America,133.48,0
+2024-04-01,Affiliate,Japan,Asia Pacific,64.69,1
+2024-04-01,Affiliate,United Arab Emirates,Middle East,84.73,0
+2024-05-01,Paid Search,United States,North America,1626.27,15
+2024-05-01,Paid Search,Canada,North America,285.92,3
+2024-05-01,Paid Search,United Kingdom,Europe,410.8,5
+2024-05-01,Paid Search,Germany,Europe,407.0,5
+2024-05-01,Paid Search,France,Europe,575.07,5
+2024-05-01,Paid Search,India,Asia Pacific,437.48,4
+2024-05-01,Paid Search,Australia,Asia Pacific,324.34,3
+2024-05-01,Paid Search,Brazil,Latin America,195.91,2
+2024-05-01,Paid Search,Japan,Asia Pacific,195.15,2
+2024-05-01,Paid Search,United Arab Emirates,Middle East,87.19,1
+2024-05-01,Paid Social,United States,North America,750.34,8
+2024-05-01,Paid Social,Canada,North America,593.88,7
+2024-05-01,Paid Social,United Kingdom,Europe,415.1,5
+2024-05-01,Paid Social,Germany,Europe,389.62,4
+2024-05-01,Paid Social,France,Europe,93.5,1
+2024-05-01,Paid Social,India,Asia Pacific,269.19,3
+2024-05-01,Paid Social,Australia,Asia Pacific,213.42,2
+2024-05-01,Paid Social,Brazil,Latin America,309.47,4
+2024-05-01,Paid Social,Japan,Asia Pacific,455.59,5
+2024-05-01,Paid Social,United Arab Emirates,Middle East,58.09,0
+2024-05-01,Organic Search,United States,North America,191.26,15
+2024-05-01,Organic Search,Canada,North America,21.07,2
+2024-05-01,Organic Search,United Kingdom,Europe,0.0,0
+2024-05-01,Organic Search,Germany,Europe,63.77,5
+2024-05-01,Organic Search,France,Europe,53.07,5
+2024-05-01,Organic Search,India,Asia Pacific,56.78,4
+2024-05-01,Organic Search,Australia,Asia Pacific,0.0,0
+2024-05-01,Organic Search,Brazil,Latin America,36.38,3
+2024-05-01,Organic Search,Japan,Asia Pacific,28.66,3
+2024-05-01,Organic Search,United Arab Emirates,Middle East,13.15,1
+2024-05-01,Email,United States,North America,19.29,1
+2024-05-01,Email,Canada,North America,31.21,2
+2024-05-01,Email,United Kingdom,Europe,16.45,1
+2024-05-01,Email,Germany,Europe,17.52,1
+2024-05-01,Email,France,Europe,0.0,0
+2024-05-01,Email,India,Asia Pacific,33.68,2
+2024-05-01,Email,Australia,Asia Pacific,0.0,0
+2024-05-01,Email,Brazil,Latin America,35.76,2
+2024-05-01,Email,Japan,Asia Pacific,16.85,1
+2024-05-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-05-01,Referral,United States,North America,114.9,4
+2024-05-01,Referral,Canada,North America,0.0,0
+2024-05-01,Referral,United Kingdom,Europe,100.64,3
+2024-05-01,Referral,Germany,Europe,0.0,0
+2024-05-01,Referral,France,Europe,0.0,0
+2024-05-01,Referral,India,Asia Pacific,65.55,2
+2024-05-01,Referral,Australia,Asia Pacific,0.0,0
+2024-05-01,Referral,Brazil,Latin America,79.1,3
+2024-05-01,Referral,Japan,Asia Pacific,0.0,0
+2024-05-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-05-01,Affiliate,United States,North America,376.15,6
+2024-05-01,Affiliate,Canada,North America,167.78,3
+2024-05-01,Affiliate,United Kingdom,Europe,121.92,2
+2024-05-01,Affiliate,Germany,Europe,65.37,1
+2024-05-01,Affiliate,France,Europe,25.34,0
+2024-05-01,Affiliate,India,Asia Pacific,125.41,2
+2024-05-01,Affiliate,Australia,Asia Pacific,63.22,1
+2024-05-01,Affiliate,Brazil,Latin America,168.12,3
+2024-05-01,Affiliate,Japan,Asia Pacific,140.5,0
+2024-05-01,Affiliate,United Arab Emirates,Middle East,58.08,1
+2024-06-01,Paid Search,United States,North America,1881.6,20
+2024-06-01,Paid Search,Canada,North America,671.99,6
+2024-06-01,Paid Search,United Kingdom,Europe,430.69,5
+2024-06-01,Paid Search,Germany,Europe,299.95,3
+2024-06-01,Paid Search,France,Europe,535.41,5
+2024-06-01,Paid Search,India,Asia Pacific,316.97,4
+2024-06-01,Paid Search,Australia,Asia Pacific,282.18,3
+2024-06-01,Paid Search,Brazil,Latin America,316.15,3
+2024-06-01,Paid Search,Japan,Asia Pacific,322.89,3
+2024-06-01,Paid Search,United Arab Emirates,Middle East,428.32,4
+2024-06-01,Paid Social,United States,North America,1029.1,12
+2024-06-01,Paid Social,Canada,North America,326.14,3
+2024-06-01,Paid Social,United Kingdom,Europe,647.75,7
+2024-06-01,Paid Social,Germany,Europe,91.91,1
+2024-06-01,Paid Social,France,Europe,168.83,2
+2024-06-01,Paid Social,India,Asia Pacific,678.95,8
+2024-06-01,Paid Social,Australia,Asia Pacific,205.92,3
+2024-06-01,Paid Social,Brazil,Latin America,176.69,2
+2024-06-01,Paid Social,Japan,Asia Pacific,157.77,2
+2024-06-01,Paid Social,United Arab Emirates,Middle East,26.43,0
+2024-06-01,Organic Search,United States,North America,160.44,13
+2024-06-01,Organic Search,Canada,North America,73.24,7
+2024-06-01,Organic Search,United Kingdom,Europe,24.63,2
+2024-06-01,Organic Search,Germany,Europe,47.62,4
+2024-06-01,Organic Search,France,Europe,35.49,3
+2024-06-01,Organic Search,India,Asia Pacific,40.06,3
+2024-06-01,Organic Search,Australia,Asia Pacific,13.09,1
+2024-06-01,Organic Search,Brazil,Latin America,76.09,6
+2024-06-01,Organic Search,Japan,Asia Pacific,26.51,2
+2024-06-01,Organic Search,United Arab Emirates,Middle East,0.0,0
+2024-06-01,Email,United States,North America,49.97,3
+2024-06-01,Email,Canada,North America,0.0,0
+2024-06-01,Email,United Kingdom,Europe,0.0,0
+2024-06-01,Email,Germany,Europe,0.0,0
+2024-06-01,Email,France,Europe,16.73,1
+2024-06-01,Email,India,Asia Pacific,0.0,0
+2024-06-01,Email,Australia,Asia Pacific,32.33,2
+2024-06-01,Email,Brazil,Latin America,0.0,0
+2024-06-01,Email,Japan,Asia Pacific,43.37,3
+2024-06-01,Email,United Arab Emirates,Middle East,16.23,1
+2024-06-01,Referral,United States,North America,117.62,4
+2024-06-01,Referral,Canada,North America,59.42,2
+2024-06-01,Referral,United Kingdom,Europe,0.0,0
+2024-06-01,Referral,Germany,Europe,0.0,0
+2024-06-01,Referral,France,Europe,33.05,1
+2024-06-01,Referral,India,Asia Pacific,28.58,1
+2024-06-01,Referral,Australia,Asia Pacific,0.0,0
+2024-06-01,Referral,Brazil,Latin America,29.59,1
+2024-06-01,Referral,Japan,Asia Pacific,0.0,0
+2024-06-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-06-01,Affiliate,United States,North America,276.88,5
+2024-06-01,Affiliate,Canada,North America,124.87,2
+2024-06-01,Affiliate,United Kingdom,Europe,234.59,4
+2024-06-01,Affiliate,Germany,Europe,68.36,1
+2024-06-01,Affiliate,France,Europe,300.03,5
+2024-06-01,Affiliate,India,Asia Pacific,57.66,1
+2024-06-01,Affiliate,Australia,Asia Pacific,67.66,1
+2024-06-01,Affiliate,Brazil,Latin America,105.17,0
+2024-06-01,Affiliate,Japan,Asia Pacific,172.33,3
+2024-06-01,Affiliate,United Arab Emirates,Middle East,37.9,0
+2024-07-01,Paid Search,United States,North America,1892.62,17
+2024-07-01,Paid Search,Canada,North America,745.7,7
+2024-07-01,Paid Search,United Kingdom,Europe,341.1,3
+2024-07-01,Paid Search,Germany,Europe,107.02,1
+2024-07-01,Paid Search,France,Europe,319.53,3
+2024-07-01,Paid Search,India,Asia Pacific,982.93,9
+2024-07-01,Paid Search,Australia,Asia Pacific,566.07,5
+2024-07-01,Paid Search,Brazil,Latin America,104.13,1
+2024-07-01,Paid Search,Japan,Asia Pacific,187.26,2
+2024-07-01,Paid Search,United Arab Emirates,Middle East,196.34,2
+2024-07-01,Paid Social,United States,North America,1225.81,14
+2024-07-01,Paid Social,Canada,North America,238.99,3
+2024-07-01,Paid Social,United Kingdom,Europe,524.73,6
+2024-07-01,Paid Social,Germany,Europe,396.71,4
+2024-07-01,Paid Social,France,Europe,206.81,2
+2024-07-01,Paid Social,India,Asia Pacific,421.8,4
+2024-07-01,Paid Social,Australia,Asia Pacific,167.2,2
+2024-07-01,Paid Social,Brazil,Latin America,78.93,1
+2024-07-01,Paid Social,Japan,Asia Pacific,90.66,1
+2024-07-01,Paid Social,United Arab Emirates,Middle East,91.1,1
+2024-07-01,Organic Search,United States,North America,157.52,11
+2024-07-01,Organic Search,Canada,North America,50.62,4
+2024-07-01,Organic Search,United Kingdom,Europe,79.74,6
+2024-07-01,Organic Search,Germany,Europe,11.36,1
+2024-07-01,Organic Search,France,Europe,15.24,1
+2024-07-01,Organic Search,India,Asia Pacific,26.92,2
+2024-07-01,Organic Search,Australia,Asia Pacific,34.72,3
+2024-07-01,Organic Search,Brazil,Latin America,25.58,2
+2024-07-01,Organic Search,Japan,Asia Pacific,39.04,3
+2024-07-01,Organic Search,United Arab Emirates,Middle East,13.36,1
+2024-07-01,Email,United States,North America,100.51,6
+2024-07-01,Email,Canada,North America,37.14,2
+2024-07-01,Email,United Kingdom,Europe,15.28,1
+2024-07-01,Email,Germany,Europe,18.15,1
+2024-07-01,Email,France,Europe,0.0,0
+2024-07-01,Email,India,Asia Pacific,0.0,0
+2024-07-01,Email,Australia,Asia Pacific,38.1,2
+2024-07-01,Email,Brazil,Latin America,30.9,2
+2024-07-01,Email,Japan,Asia Pacific,19.06,1
+2024-07-01,Email,United Arab Emirates,Middle East,17.62,1
+2024-07-01,Referral,United States,North America,174.55,6
+2024-07-01,Referral,Canada,North America,0.0,0
+2024-07-01,Referral,United Kingdom,Europe,56.68,2
+2024-07-01,Referral,Germany,Europe,29.9,1
+2024-07-01,Referral,France,Europe,25.26,1
+2024-07-01,Referral,India,Asia Pacific,57.62,2
+2024-07-01,Referral,Australia,Asia Pacific,38.32,1
+2024-07-01,Referral,Brazil,Latin America,0.0,0
+2024-07-01,Referral,Japan,Asia Pacific,53.42,2
+2024-07-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-07-01,Affiliate,United States,North America,221.24,3
+2024-07-01,Affiliate,Canada,North America,60.1,1
+2024-07-01,Affiliate,United Kingdom,Europe,130.19,2
+2024-07-01,Affiliate,Germany,Europe,55.87,1
+2024-07-01,Affiliate,France,Europe,111.3,2
+2024-07-01,Affiliate,India,Asia Pacific,161.15,3
+2024-07-01,Affiliate,Australia,Asia Pacific,124.44,0
+2024-07-01,Affiliate,Brazil,Latin America,117.7,2
+2024-07-01,Affiliate,Japan,Asia Pacific,70.26,1
+2024-07-01,Affiliate,United Arab Emirates,Middle East,59.69,1
+2024-08-01,Paid Search,United States,North America,1489.45,17
+2024-08-01,Paid Search,Canada,North America,649.03,7
+2024-08-01,Paid Search,United Kingdom,Europe,201.32,2
+2024-08-01,Paid Search,Germany,Europe,519.42,5
+2024-08-01,Paid Search,France,Europe,214.07,2
+2024-08-01,Paid Search,India,Asia Pacific,87.19,1
+2024-08-01,Paid Search,Australia,Asia Pacific,114.5,0
+2024-08-01,Paid Search,Brazil,Latin America,191.06,2
+2024-08-01,Paid Search,Japan,Asia Pacific,300.99,3
+2024-08-01,Paid Search,United Arab Emirates,Middle East,98.33,1
+2024-08-01,Paid Social,United States,North America,1080.87,12
+2024-08-01,Paid Social,Canada,North America,368.25,4
+2024-08-01,Paid Social,United Kingdom,Europe,464.2,5
+2024-08-01,Paid Social,Germany,Europe,319.61,4
+2024-08-01,Paid Social,France,Europe,257.31,3
+2024-08-01,Paid Social,India,Asia Pacific,377.81,4
+2024-08-01,Paid Social,Australia,Asia Pacific,248.87,3
+2024-08-01,Paid Social,Brazil,Latin America,317.81,4
+2024-08-01,Paid Social,Japan,Asia Pacific,321.11,4
+2024-08-01,Paid Social,United Arab Emirates,Middle East,170.65,2
+2024-08-01,Organic Search,United States,North America,151.23,12
+2024-08-01,Organic Search,Canada,North America,36.32,3
+2024-08-01,Organic Search,United Kingdom,Europe,37.05,3
+2024-08-01,Organic Search,Germany,Europe,67.19,5
+2024-08-01,Organic Search,France,Europe,57.35,4
+2024-08-01,Organic Search,India,Asia Pacific,61.4,4
+2024-08-01,Organic Search,Australia,Asia Pacific,0.0,0
+2024-08-01,Organic Search,Brazil,Latin America,22.06,2
+2024-08-01,Organic Search,Japan,Asia Pacific,22.36,2
+2024-08-01,Organic Search,United Arab Emirates,Middle East,12.22,1
+2024-08-01,Email,United States,North America,138.79,8
+2024-08-01,Email,Canada,North America,0.0,0
+2024-08-01,Email,United Kingdom,Europe,39.51,2
+2024-08-01,Email,Germany,Europe,30.81,2
+2024-08-01,Email,France,Europe,0.0,0
+2024-08-01,Email,India,Asia Pacific,18.51,1
+2024-08-01,Email,Australia,Asia Pacific,17.71,1
+2024-08-01,Email,Brazil,Latin America,0.0,0
+2024-08-01,Email,Japan,Asia Pacific,16.77,1
+2024-08-01,Email,United Arab Emirates,Middle East,29.12,2
+2024-08-01,Referral,United States,North America,102.15,3
+2024-08-01,Referral,Canada,North America,28.43,1
+2024-08-01,Referral,United Kingdom,Europe,64.1,2
+2024-08-01,Referral,Germany,Europe,112.46,4
+2024-08-01,Referral,France,Europe,98.33,3
+2024-08-01,Referral,India,Asia Pacific,0.0,0
+2024-08-01,Referral,Australia,Asia Pacific,0.0,0
+2024-08-01,Referral,Brazil,Latin America,26.76,1
+2024-08-01,Referral,Japan,Asia Pacific,59.24,2
+2024-08-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-08-01,Affiliate,United States,North America,385.79,6
+2024-08-01,Affiliate,Canada,North America,62.23,1
+2024-08-01,Affiliate,United Kingdom,Europe,63.21,0
+2024-08-01,Affiliate,Germany,Europe,299.55,5
+2024-08-01,Affiliate,France,Europe,60.9,1
+2024-08-01,Affiliate,India,Asia Pacific,245.36,4
+2024-08-01,Affiliate,Australia,Asia Pacific,23.92,0
+2024-08-01,Affiliate,Brazil,Latin America,124.24,2
+2024-08-01,Affiliate,Japan,Asia Pacific,60.91,1
+2024-08-01,Affiliate,United Arab Emirates,Middle East,123.62,2
+2024-09-01,Paid Search,United States,North America,1533.58,16
+2024-09-01,Paid Search,Canada,North America,566.44,5
+2024-09-01,Paid Search,United Kingdom,Europe,325.01,3
+2024-09-01,Paid Search,Germany,Europe,420.94,4
+2024-09-01,Paid Search,France,Europe,259.02,3
+2024-09-01,Paid Search,India,Asia Pacific,385.67,4
+2024-09-01,Paid Search,Australia,Asia Pacific,725.03,7
+2024-09-01,Paid Search,Brazil,Latin America,433.89,5
+2024-09-01,Paid Search,Japan,Asia Pacific,298.32,3
+2024-09-01,Paid Search,United Arab Emirates,Middle East,486.15,5
+2024-09-01,Paid Social,United States,North America,1434.77,15
+2024-09-01,Paid Social,Canada,North America,201.03,2
+2024-09-01,Paid Social,United Kingdom,Europe,81.46,1
+2024-09-01,Paid Social,Germany,Europe,622.68,6
+2024-09-01,Paid Social,France,Europe,182.64,2
+2024-09-01,Paid Social,India,Asia Pacific,307.9,4
+2024-09-01,Paid Social,Australia,Asia Pacific,271.4,3
+2024-09-01,Paid Social,Brazil,Latin America,102.54,1
+2024-09-01,Paid Social,Japan,Asia Pacific,327.62,4
+2024-09-01,Paid Social,United Arab Emirates,Middle East,102.6,0
+2024-09-01,Organic Search,United States,North America,165.8,12
+2024-09-01,Organic Search,Canada,North America,0.0,0
+2024-09-01,Organic Search,United Kingdom,Europe,24.02,2
+2024-09-01,Organic Search,Germany,Europe,23.99,2
+2024-09-01,Organic Search,France,Europe,27.36,2
+2024-09-01,Organic Search,India,Asia Pacific,63.41,5
+2024-09-01,Organic Search,Australia,Asia Pacific,28.48,2
+2024-09-01,Organic Search,Brazil,Latin America,41.18,3
+2024-09-01,Organic Search,Japan,Asia Pacific,49.5,4
+2024-09-01,Organic Search,United Arab Emirates,Middle East,12.59,1
+2024-09-01,Email,United States,North America,82.45,5
+2024-09-01,Email,Canada,North America,0.0,0
+2024-09-01,Email,United Kingdom,Europe,37.3,2
+2024-09-01,Email,Germany,Europe,49.67,3
+2024-09-01,Email,France,Europe,58.39,3
+2024-09-01,Email,India,Asia Pacific,37.24,2
+2024-09-01,Email,Australia,Asia Pacific,17.92,1
+2024-09-01,Email,Brazil,Latin America,32.9,2
+2024-09-01,Email,Japan,Asia Pacific,38.59,2
+2024-09-01,Email,United Arab Emirates,Middle East,21.19,1
+2024-09-01,Referral,United States,North America,127.1,4
+2024-09-01,Referral,Canada,North America,0.0,0
+2024-09-01,Referral,United Kingdom,Europe,0.0,0
+2024-09-01,Referral,Germany,Europe,60.78,2
+2024-09-01,Referral,France,Europe,28.86,1
+2024-09-01,Referral,India,Asia Pacific,95.69,3
+2024-09-01,Referral,Australia,Asia Pacific,61.27,2
+2024-09-01,Referral,Brazil,Latin America,26.52,1
+2024-09-01,Referral,Japan,Asia Pacific,30.79,1
+2024-09-01,Referral,United Arab Emirates,Middle East,26.23,1
+2024-09-01,Affiliate,United States,North America,442.21,6
+2024-09-01,Affiliate,Canada,North America,119.59,2
+2024-09-01,Affiliate,United Kingdom,Europe,371.41,6
+2024-09-01,Affiliate,Germany,Europe,326.36,5
+2024-09-01,Affiliate,France,Europe,102.01,0
+2024-09-01,Affiliate,India,Asia Pacific,95.55,0
+2024-09-01,Affiliate,Australia,Asia Pacific,76.85,0
+2024-09-01,Affiliate,Brazil,Latin America,62.08,1
+2024-09-01,Affiliate,Japan,Asia Pacific,156.21,3
+2024-09-01,Affiliate,United Arab Emirates,Middle East,119.59,2
+2024-10-01,Paid Search,United States,North America,2319.26,23
+2024-10-01,Paid Search,Canada,North America,492.63,5
+2024-10-01,Paid Search,United Kingdom,Europe,842.43,8
+2024-10-01,Paid Search,Germany,Europe,424.93,4
+2024-10-01,Paid Search,France,Europe,174.23,2
+2024-10-01,Paid Search,India,Asia Pacific,918.9,9
+2024-10-01,Paid Search,Australia,Asia Pacific,191.13,2
+2024-10-01,Paid Search,Brazil,Latin America,327.74,3
+2024-10-01,Paid Search,Japan,Asia Pacific,225.85,2
+2024-10-01,Paid Search,United Arab Emirates,Middle East,117.28,1
+2024-10-01,Paid Social,United States,North America,1642.45,18
+2024-10-01,Paid Social,Canada,North America,200.69,2
+2024-10-01,Paid Social,United Kingdom,Europe,384.87,4
+2024-10-01,Paid Social,Germany,Europe,259.61,3
+2024-10-01,Paid Social,France,Europe,296.11,3
+2024-10-01,Paid Social,India,Asia Pacific,250.42,3
+2024-10-01,Paid Social,Australia,Asia Pacific,310.82,4
+2024-10-01,Paid Social,Brazil,Latin America,195.18,2
+2024-10-01,Paid Social,Japan,Asia Pacific,178.0,2
+2024-10-01,Paid Social,United Arab Emirates,Middle East,45.48,0
+2024-10-01,Organic Search,United States,North America,216.01,16
+2024-10-01,Organic Search,Canada,North America,35.22,3
+2024-10-01,Organic Search,United Kingdom,Europe,36.83,3
+2024-10-01,Organic Search,Germany,Europe,78.32,6
+2024-10-01,Organic Search,France,Europe,44.05,3
+2024-10-01,Organic Search,India,Asia Pacific,66.17,6
+2024-10-01,Organic Search,Australia,Asia Pacific,36.91,3
+2024-10-01,Organic Search,Brazil,Latin America,43.25,3
+2024-10-01,Organic Search,Japan,Asia Pacific,34.63,3
+2024-10-01,Organic Search,United Arab Emirates,Middle East,40.74,3
+2024-10-01,Email,United States,North America,104.42,6
+2024-10-01,Email,Canada,North America,32.17,2
+2024-10-01,Email,United Kingdom,Europe,34.49,2
+2024-10-01,Email,Germany,Europe,31.15,2
+2024-10-01,Email,France,Europe,35.69,2
+2024-10-01,Email,India,Asia Pacific,14.12,1
+2024-10-01,Email,Australia,Asia Pacific,15.81,1
+2024-10-01,Email,Brazil,Latin America,18.53,1
+2024-10-01,Email,Japan,Asia Pacific,19.84,1
+2024-10-01,Email,United Arab Emirates,Middle East,15.15,1
+2024-10-01,Referral,United States,North America,149.79,5
+2024-10-01,Referral,Canada,North America,95.31,3
+2024-10-01,Referral,United Kingdom,Europe,30.84,1
+2024-10-01,Referral,Germany,Europe,27.93,1
+2024-10-01,Referral,France,Europe,63.14,2
+2024-10-01,Referral,India,Asia Pacific,54.82,2
+2024-10-01,Referral,Australia,Asia Pacific,22.92,1
+2024-10-01,Referral,Brazil,Latin America,69.57,2
+2024-10-01,Referral,Japan,Asia Pacific,0.0,0
+2024-10-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-10-01,Affiliate,United States,North America,425.84,7
+2024-10-01,Affiliate,Canada,North America,193.75,3
+2024-10-01,Affiliate,United Kingdom,Europe,128.51,2
+2024-10-01,Affiliate,Germany,Europe,232.22,4
+2024-10-01,Affiliate,France,Europe,37.55,0
+2024-10-01,Affiliate,India,Asia Pacific,172.11,3
+2024-10-01,Affiliate,Australia,Asia Pacific,67.23,1
+2024-10-01,Affiliate,Brazil,Latin America,69.03,1
+2024-10-01,Affiliate,Japan,Asia Pacific,124.29,2
+2024-10-01,Affiliate,United Arab Emirates,Middle East,131.99,0
+2024-11-01,Paid Search,United States,North America,4726.21,38
+2024-11-01,Paid Search,Canada,North America,797.2,6
+2024-11-01,Paid Search,United Kingdom,Europe,895.54,7
+2024-11-01,Paid Search,Germany,Europe,801.71,7
+2024-11-01,Paid Search,France,Europe,729.04,6
+2024-11-01,Paid Search,India,Asia Pacific,1219.79,10
+2024-11-01,Paid Search,Australia,Asia Pacific,647.06,6
+2024-11-01,Paid Search,Brazil,Latin America,325.43,3
+2024-11-01,Paid Search,Japan,Asia Pacific,1075.54,8
+2024-11-01,Paid Search,United Arab Emirates,Middle East,570.52,4
+2024-11-01,Paid Social,United States,North America,2222.44,19
+2024-11-01,Paid Social,Canada,North America,645.58,6
+2024-11-01,Paid Social,United Kingdom,Europe,852.12,7
+2024-11-01,Paid Social,Germany,Europe,395.85,3
+2024-11-01,Paid Social,France,Europe,537.33,5
+2024-11-01,Paid Social,India,Asia Pacific,933.12,9
+2024-11-01,Paid Social,Australia,Asia Pacific,96.99,1
+2024-11-01,Paid Social,Brazil,Latin America,360.59,3
+2024-11-01,Paid Social,Japan,Asia Pacific,1328.9,11
+2024-11-01,Paid Social,United Arab Emirates,Middle East,323.8,3
+2024-11-01,Organic Search,United States,North America,252.22,22
+2024-11-01,Organic Search,Canada,North America,60.62,4
+2024-11-01,Organic Search,United Kingdom,Europe,100.78,7
+2024-11-01,Organic Search,Germany,Europe,111.52,8
+2024-11-01,Organic Search,France,Europe,38.35,3
+2024-11-01,Organic Search,India,Asia Pacific,61.06,5
+2024-11-01,Organic Search,Australia,Asia Pacific,15.72,1
+2024-11-01,Organic Search,Brazil,Latin America,12.51,1
+2024-11-01,Organic Search,Japan,Asia Pacific,49.07,4
+2024-11-01,Organic Search,United Arab Emirates,Middle East,0.0,0
+2024-11-01,Email,United States,North America,151.72,10
+2024-11-01,Email,Canada,North America,68.51,4
+2024-11-01,Email,United Kingdom,Europe,19.02,1
+2024-11-01,Email,Germany,Europe,0.0,0
+2024-11-01,Email,France,Europe,0.0,0
+2024-11-01,Email,India,Asia Pacific,0.0,0
+2024-11-01,Email,Australia,Asia Pacific,34.56,2
+2024-11-01,Email,Brazil,Latin America,18.67,1
+2024-11-01,Email,Japan,Asia Pacific,0.0,0
+2024-11-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-11-01,Referral,United States,North America,262.91,11
+2024-11-01,Referral,Canada,North America,66.73,2
+2024-11-01,Referral,United Kingdom,Europe,103.15,3
+2024-11-01,Referral,Germany,Europe,189.81,6
+2024-11-01,Referral,France,Europe,30.6,1
+2024-11-01,Referral,India,Asia Pacific,152.68,5
+2024-11-01,Referral,Australia,Asia Pacific,0.0,0
+2024-11-01,Referral,Brazil,Latin America,63.12,3
+2024-11-01,Referral,Japan,Asia Pacific,66.72,2
+2024-11-01,Referral,United Arab Emirates,Middle East,0.0,0
+2024-11-01,Affiliate,United States,North America,504.79,7
+2024-11-01,Affiliate,Canada,North America,59.97,1
+2024-11-01,Affiliate,United Kingdom,Europe,176.5,3
+2024-11-01,Affiliate,Germany,Europe,210.69,3
+2024-11-01,Affiliate,France,Europe,127.32,0
+2024-11-01,Affiliate,India,Asia Pacific,332.74,5
+2024-11-01,Affiliate,Australia,Asia Pacific,331.75,4
+2024-11-01,Affiliate,Brazil,Latin America,122.83,2
+2024-11-01,Affiliate,Japan,Asia Pacific,138.12,2
+2024-11-01,Affiliate,United Arab Emirates,Middle East,32.06,0
+2024-12-01,Paid Search,United States,North America,3507.73,31
+2024-12-01,Paid Search,Canada,North America,589.88,5
+2024-12-01,Paid Search,United Kingdom,Europe,903.7,7
+2024-12-01,Paid Search,Germany,Europe,875.07,7
+2024-12-01,Paid Search,France,Europe,403.1,3
+2024-12-01,Paid Search,India,Asia Pacific,375.21,3
+2024-12-01,Paid Search,Australia,Asia Pacific,308.11,3
+2024-12-01,Paid Search,Brazil,Latin America,625.68,5
+2024-12-01,Paid Search,Japan,Asia Pacific,1224.42,9
+2024-12-01,Paid Search,United Arab Emirates,Middle East,195.35,2
+2024-12-01,Paid Social,United States,North America,2015.85,20
+2024-12-01,Paid Social,Canada,North America,220.71,2
+2024-12-01,Paid Social,United Kingdom,Europe,815.67,6
+2024-12-01,Paid Social,Germany,Europe,187.06,2
+2024-12-01,Paid Social,France,Europe,761.2,7
+2024-12-01,Paid Social,India,Asia Pacific,470.68,4
+2024-12-01,Paid Social,Australia,Asia Pacific,497.93,4
+2024-12-01,Paid Social,Brazil,Latin America,639.56,6
+2024-12-01,Paid Social,Japan,Asia Pacific,624.24,6
+2024-12-01,Paid Social,United Arab Emirates,Middle East,369.82,3
+2024-12-01,Organic Search,United States,North America,282.26,19
+2024-12-01,Organic Search,Canada,North America,76.22,5
+2024-12-01,Organic Search,United Kingdom,Europe,74.94,6
+2024-12-01,Organic Search,Germany,Europe,81.99,6
+2024-12-01,Organic Search,France,Europe,13.5,1
+2024-12-01,Organic Search,India,Asia Pacific,52.91,5
+2024-12-01,Organic Search,Australia,Asia Pacific,56.78,4
+2024-12-01,Organic Search,Brazil,Latin America,18.44,2
+2024-12-01,Organic Search,Japan,Asia Pacific,27.79,2
+2024-12-01,Organic Search,United Arab Emirates,Middle East,12.92,1
+2024-12-01,Email,United States,North America,113.1,9
+2024-12-01,Email,Canada,North America,0.0,0
+2024-12-01,Email,United Kingdom,Europe,34.41,2
+2024-12-01,Email,Germany,Europe,50.49,3
+2024-12-01,Email,France,Europe,38.22,2
+2024-12-01,Email,India,Asia Pacific,17.01,1
+2024-12-01,Email,Australia,Asia Pacific,38.27,2
+2024-12-01,Email,Brazil,Latin America,18.57,1
+2024-12-01,Email,Japan,Asia Pacific,0.0,0
+2024-12-01,Email,United Arab Emirates,Middle East,0.0,0
+2024-12-01,Referral,United States,North America,289.47,9
+2024-12-01,Referral,Canada,North America,62.58,2
+2024-12-01,Referral,United Kingdom,Europe,28.55,1
+2024-12-01,Referral,Germany,Europe,96.1,3
+2024-12-01,Referral,France,Europe,0.0,0
+2024-12-01,Referral,India,Asia Pacific,29.36,1
+2024-12-01,Referral,Australia,Asia Pacific,0.0,0
+2024-12-01,Referral,Brazil,Latin America,93.47,3
+2024-12-01,Referral,Japan,Asia Pacific,0.0,0
+2024-12-01,Referral,United Arab Emirates,Middle East,59.99,2
+2024-12-01,Affiliate,United States,North America,859.65,12
+2024-12-01,Affiliate,Canada,North America,135.77,2
+2024-12-01,Affiliate,United Kingdom,Europe,129.81,2
+2024-12-01,Affiliate,Germany,Europe,251.07,4
+2024-12-01,Affiliate,France,Europe,293.81,4
+2024-12-01,Affiliate,India,Asia Pacific,131.61,2
+2024-12-01,Affiliate,Australia,Asia Pacific,127.24,2
+2024-12-01,Affiliate,Brazil,Latin America,243.1,4
+2024-12-01,Affiliate,Japan,Asia Pacific,112.95,2
+2024-12-01,Affiliate,United Arab Emirates,Middle East,172.96,3
+2025-01-01,Paid Search,United States,North America,1581.94,16
+2025-01-01,Paid Search,Canada,North America,106.17,1
+2025-01-01,Paid Search,United Kingdom,Europe,706.56,7
+2025-01-01,Paid Search,Germany,Europe,912.92,9
+2025-01-01,Paid Search,France,Europe,346.52,4
+2025-01-01,Paid Search,India,Asia Pacific,611.7,6
+2025-01-01,Paid Search,Australia,Asia Pacific,107.16,1
+2025-01-01,Paid Search,Brazil,Latin America,206.66,2
+2025-01-01,Paid Search,Japan,Asia Pacific,205.9,2
+2025-01-01,Paid Search,United Arab Emirates,Middle East,307.87,3
+2025-01-01,Paid Social,United States,North America,1111.65,12
+2025-01-01,Paid Social,Canada,North America,221.0,2
+2025-01-01,Paid Social,United Kingdom,Europe,301.72,3
+2025-01-01,Paid Social,Germany,Europe,496.94,5
+2025-01-01,Paid Social,France,Europe,91.91,1
+2025-01-01,Paid Social,India,Asia Pacific,237.95,3
+2025-01-01,Paid Social,Australia,Asia Pacific,208.28,2
+2025-01-01,Paid Social,Brazil,Latin America,590.45,6
+2025-01-01,Paid Social,Japan,Asia Pacific,157.5,2
+2025-01-01,Paid Social,United Arab Emirates,Middle East,161.59,2
+2025-01-01,Organic Search,United States,North America,180.69,13
+2025-01-01,Organic Search,Canada,North America,43.66,3
+2025-01-01,Organic Search,United Kingdom,Europe,0.0,0
+2025-01-01,Organic Search,Germany,Europe,40.7,3
+2025-01-01,Organic Search,France,Europe,70.47,5
+2025-01-01,Organic Search,India,Asia Pacific,33.14,3
+2025-01-01,Organic Search,Australia,Asia Pacific,0.0,0
+2025-01-01,Organic Search,Brazil,Latin America,49.85,4
+2025-01-01,Organic Search,Japan,Asia Pacific,41.33,3
+2025-01-01,Organic Search,United Arab Emirates,Middle East,30.66,2
+2025-01-01,Email,United States,North America,143.74,7
+2025-01-01,Email,Canada,North America,22.55,1
+2025-01-01,Email,United Kingdom,Europe,60.3,3
+2025-01-01,Email,Germany,Europe,17.46,1
+2025-01-01,Email,France,Europe,0.0,0
+2025-01-01,Email,India,Asia Pacific,15.09,1
+2025-01-01,Email,Australia,Asia Pacific,40.19,2
+2025-01-01,Email,Brazil,Latin America,37.56,2
+2025-01-01,Email,Japan,Asia Pacific,31.82,2
+2025-01-01,Email,United Arab Emirates,Middle East,0.0,0
+2025-01-01,Referral,United States,North America,350.08,13
+2025-01-01,Referral,Canada,North America,0.0,0
+2025-01-01,Referral,United Kingdom,Europe,114.5,4
+2025-01-01,Referral,Germany,Europe,0.0,0
+2025-01-01,Referral,France,Europe,31.73,1
+2025-01-01,Referral,India,Asia Pacific,58.8,2
+2025-01-01,Referral,Australia,Asia Pacific,30.99,1
+2025-01-01,Referral,Brazil,Latin America,0.0,0
+2025-01-01,Referral,Japan,Asia Pacific,32.33,1
+2025-01-01,Referral,United Arab Emirates,Middle East,27.31,1
+2025-01-01,Affiliate,United States,North America,517.79,8
+2025-01-01,Affiliate,Canada,North America,59.18,1
+2025-01-01,Affiliate,United Kingdom,Europe,159.22,3
+2025-01-01,Affiliate,Germany,Europe,63.68,1
+2025-01-01,Affiliate,France,Europe,28.58,0
+2025-01-01,Affiliate,India,Asia Pacific,186.71,3
+2025-01-01,Affiliate,Australia,Asia Pacific,127.21,2
+2025-01-01,Affiliate,Brazil,Latin America,65.28,1
+2025-01-01,Affiliate,Japan,Asia Pacific,71.13,1
+2025-01-01,Affiliate,United Arab Emirates,Middle East,66.53,1
+2025-02-01,Paid Search,United States,North America,2135.21,20
+2025-02-01,Paid Search,Canada,North America,201.27,2
+2025-02-01,Paid Search,United Kingdom,Europe,327.04,3
+2025-02-01,Paid Search,Germany,Europe,448.45,5
+2025-02-01,Paid Search,France,Europe,415.73,4
+2025-02-01,Paid Search,India,Asia Pacific,599.23,6
+2025-02-01,Paid Search,Australia,Asia Pacific,339.26,3
+2025-02-01,Paid Search,Brazil,Latin America,231.71,2
+2025-02-01,Paid Search,Japan,Asia Pacific,445.01,4
+2025-02-01,Paid Search,United Arab Emirates,Middle East,62.82,0
+2025-02-01,Paid Social,United States,North America,1030.65,13
+2025-02-01,Paid Social,Canada,North America,96.11,1
+2025-02-01,Paid Social,United Kingdom,Europe,581.74,6
+2025-02-01,Paid Social,Germany,Europe,290.0,3
+2025-02-01,Paid Social,France,Europe,396.92,4
+2025-02-01,Paid Social,India,Asia Pacific,311.17,3
+2025-02-01,Paid Social,Australia,Asia Pacific,271.3,3
+2025-02-01,Paid Social,Brazil,Latin America,311.21,3
+2025-02-01,Paid Social,Japan,Asia Pacific,173.05,2
+2025-02-01,Paid Social,United Arab Emirates,Middle East,69.92,0
+2025-02-01,Organic Search,United States,North America,206.53,15
+2025-02-01,Organic Search,Canada,North America,41.93,3
+2025-02-01,Organic Search,United Kingdom,Europe,36.27,3
+2025-02-01,Organic Search,Germany,Europe,26.16,2
+2025-02-01,Organic Search,France,Europe,16.97,1
+2025-02-01,Organic Search,India,Asia Pacific,63.43,6
+2025-02-01,Organic Search,Australia,Asia Pacific,23.67,2
+2025-02-01,Organic Search,Brazil,Latin America,61.5,5
+2025-02-01,Organic Search,Japan,Asia Pacific,31.54,2
+2025-02-01,Organic Search,United Arab Emirates,Middle East,0.0,0
+2025-02-01,Email,United States,North America,93.8,5
+2025-02-01,Email,Canada,North America,0.0,0
+2025-02-01,Email,United Kingdom,Europe,0.0,0
+2025-02-01,Email,Germany,Europe,0.0,0
+2025-02-01,Email,France,Europe,33.29,2
+2025-02-01,Email,India,Asia Pacific,19.2,1
+2025-02-01,Email,Australia,Asia Pacific,0.0,0
+2025-02-01,Email,Brazil,Latin America,0.0,0
+2025-02-01,Email,Japan,Asia Pacific,17.65,1
+2025-02-01,Email,United Arab Emirates,Middle East,17.93,1
+2025-02-01,Referral,United States,North America,344.29,11
+2025-02-01,Referral,Canada,North America,30.35,1
+2025-02-01,Referral,United Kingdom,Europe,30.49,1
+2025-02-01,Referral,Germany,Europe,145.19,4
+2025-02-01,Referral,France,Europe,83.07,3
+2025-02-01,Referral,India,Asia Pacific,96.96,3
+2025-02-01,Referral,Australia,Asia Pacific,30.07,1
+2025-02-01,Referral,Brazil,Latin America,0.0,0
+2025-02-01,Referral,Japan,Asia Pacific,77.94,3
+2025-02-01,Referral,United Arab Emirates,Middle East,27.6,1
+2025-02-01,Affiliate,United States,North America,870.92,12
+2025-02-01,Affiliate,Canada,North America,55.41,1
+2025-02-01,Affiliate,United Kingdom,Europe,202.52,3
+2025-02-01,Affiliate,Germany,Europe,128.98,2
+2025-02-01,Affiliate,France,Europe,193.13,3
+2025-02-01,Affiliate,India,Asia Pacific,71.14,1
+2025-02-01,Affiliate,Australia,Asia Pacific,61.55,1
+2025-02-01,Affiliate,Brazil,Latin America,123.8,2
+2025-02-01,Affiliate,Japan,Asia Pacific,57.62,1
+2025-02-01,Affiliate,United Arab Emirates,Middle East,65.55,1
+2025-03-01,Paid Search,United States,North America,2124.1,20
+2025-03-01,Paid Search,Canada,North America,602.11,5
+2025-03-01,Paid Search,United Kingdom,Europe,782.4,8
+2025-03-01,Paid Search,Germany,Europe,557.29,5
+2025-03-01,Paid Search,France,Europe,315.85,3
+2025-03-01,Paid Search,India,Asia Pacific,961.27,10
+2025-03-01,Paid Search,Australia,Asia Pacific,500.25,4
+2025-03-01,Paid Search,Brazil,Latin America,414.31,4
+2025-03-01,Paid Search,Japan,Asia Pacific,219.46,2
+2025-03-01,Paid Search,United Arab Emirates,Middle East,202.63,2
+2025-03-01,Paid Social,United States,North America,1162.42,12
+2025-03-01,Paid Social,Canada,North America,464.24,5
+2025-03-01,Paid Social,United Kingdom,Europe,695.67,6
+2025-03-01,Paid Social,Germany,Europe,198.45,2
+2025-03-01,Paid Social,France,Europe,164.1,2
+2025-03-01,Paid Social,India,Asia Pacific,449.65,5
+2025-03-01,Paid Social,Australia,Asia Pacific,418.3,4
+2025-03-01,Paid Social,Brazil,Latin America,356.37,4
+2025-03-01,Paid Social,Japan,Asia Pacific,433.37,4
+2025-03-01,Paid Social,United Arab Emirates,Middle East,220.9,2
+2025-03-01,Organic Search,United States,North America,134.27,9
+2025-03-01,Organic Search,Canada,North America,28.09,2
+2025-03-01,Organic Search,United Kingdom,Europe,74.15,6
+2025-03-01,Organic Search,Germany,Europe,43.43,3
+2025-03-01,Organic Search,France,Europe,38.84,3
+2025-03-01,Organic Search,India,Asia Pacific,85.73,7
+2025-03-01,Organic Search,Australia,Asia Pacific,64.6,5
+2025-03-01,Organic Search,Brazil,Latin America,42.19,3
+2025-03-01,Organic Search,Japan,Asia Pacific,73.02,5
+2025-03-01,Organic Search,United Arab Emirates,Middle East,14.96,1
+2025-03-01,Email,United States,North America,144.17,8
+2025-03-01,Email,Canada,North America,35.36,2
+2025-03-01,Email,United Kingdom,Europe,18.27,1
+2025-03-01,Email,Germany,Europe,0.0,0
+2025-03-01,Email,France,Europe,22.1,1
+2025-03-01,Email,India,Asia Pacific,0.0,0
+2025-03-01,Email,Australia,Asia Pacific,18.53,1
+2025-03-01,Email,Brazil,Latin America,54.58,3
+2025-03-01,Email,Japan,Asia Pacific,27.73,2
+2025-03-01,Email,United Arab Emirates,Middle East,37.36,2
+2025-03-01,Referral,United States,North America,354.55,10
+2025-03-01,Referral,Canada,North America,55.27,2
+2025-03-01,Referral,United Kingdom,Europe,124.61,4
+2025-03-01,Referral,Germany,Europe,0.0,0
+2025-03-01,Referral,France,Europe,61.78,2
+2025-03-01,Referral,India,Asia Pacific,28.36,1
+2025-03-01,Referral,Australia,Asia Pacific,61.1,2
+2025-03-01,Referral,Brazil,Latin America,59.73,2
+2025-03-01,Referral,Japan,Asia Pacific,0.0,0
+2025-03-01,Referral,United Arab Emirates,Middle East,34.22,1
+2025-03-01,Affiliate,United States,North America,710.98,10
+2025-03-01,Affiliate,Canada,North America,171.4,3
+2025-03-01,Affiliate,United Kingdom,Europe,61.88,1
+2025-03-01,Affiliate,Germany,Europe,142.06,0
+2025-03-01,Affiliate,France,Europe,49.53,1
+2025-03-01,Affiliate,India,Asia Pacific,59.82,1
+2025-03-01,Affiliate,Australia,Asia Pacific,122.73,2
+2025-03-01,Affiliate,Brazil,Latin America,68.02,1
+2025-03-01,Affiliate,Japan,Asia Pacific,116.04,2
+2025-03-01,Affiliate,United Arab Emirates,Middle East,57.41,1
+2025-04-01,Paid Search,United States,North America,2273.59,24
+2025-04-01,Paid Search,Canada,North America,400.52,5
+2025-04-01,Paid Search,United Kingdom,Europe,974.21,9
+2025-04-01,Paid Search,Germany,Europe,345.22,3
+2025-04-01,Paid Search,France,Europe,316.18,3
+2025-04-01,Paid Search,India,Asia Pacific,569.67,5
+2025-04-01,Paid Search,Australia,Asia Pacific,506.7,5
+2025-04-01,Paid Search,Brazil,Latin America,530.46,5
+2025-04-01,Paid Search,Japan,Asia Pacific,304.02,3
+2025-04-01,Paid Search,United Arab Emirates,Middle East,188.43,2
+2025-04-01,Paid Social,United States,North America,1078.92,11
+2025-04-01,Paid Social,Canada,North America,361.07,4
+2025-04-01,Paid Social,United Kingdom,Europe,669.07,7
+2025-04-01,Paid Social,Germany,Europe,598.77,6
+2025-04-01,Paid Social,France,Europe,487.16,5
+2025-04-01,Paid Social,India,Asia Pacific,669.34,6
+2025-04-01,Paid Social,Australia,Asia Pacific,181.16,2
+2025-04-01,Paid Social,Brazil,Latin America,539.31,6
+2025-04-01,Paid Social,Japan,Asia Pacific,293.09,3
+2025-04-01,Paid Social,United Arab Emirates,Middle East,90.41,1
+2025-04-01,Organic Search,United States,North America,202.41,19
+2025-04-01,Organic Search,Canada,North America,13.83,1
+2025-04-01,Organic Search,United Kingdom,Europe,87.67,6
+2025-04-01,Organic Search,Germany,Europe,44.93,3
+2025-04-01,Organic Search,France,Europe,40.3,3
+2025-04-01,Organic Search,India,Asia Pacific,75.44,5
+2025-04-01,Organic Search,Australia,Asia Pacific,25.84,2
+2025-04-01,Organic Search,Brazil,Latin America,44.67,3
+2025-04-01,Organic Search,Japan,Asia Pacific,14.24,1
+2025-04-01,Organic Search,United Arab Emirates,Middle East,27.58,2
+2025-04-01,Email,United States,North America,194.81,11
+2025-04-01,Email,Canada,North America,40.57,2
+2025-04-01,Email,United Kingdom,Europe,57.42,3
+2025-04-01,Email,Germany,Europe,32.56,2
+2025-04-01,Email,France,Europe,43.05,2
+2025-04-01,Email,India,Asia Pacific,28.54,2
+2025-04-01,Email,Australia,Asia Pacific,0.0,0
+2025-04-01,Email,Brazil,Latin America,39.83,2
+2025-04-01,Email,Japan,Asia Pacific,28.83,2
+2025-04-01,Email,United Arab Emirates,Middle East,0.0,0
+2025-04-01,Referral,United States,North America,344.26,10
+2025-04-01,Referral,Canada,North America,70.92,2
+2025-04-01,Referral,United Kingdom,Europe,59.92,2
+2025-04-01,Referral,Germany,Europe,54.31,2
+2025-04-01,Referral,France,Europe,116.26,4
+2025-04-01,Referral,India,Asia Pacific,140.4,4
+2025-04-01,Referral,Australia,Asia Pacific,26.82,1
+2025-04-01,Referral,Brazil,Latin America,0.0,0
+2025-04-01,Referral,Japan,Asia Pacific,0.0,0
+2025-04-01,Referral,United Arab Emirates,Middle East,58.79,2
+2025-04-01,Affiliate,United States,North America,390.97,7
+2025-04-01,Affiliate,Canada,North America,66.63,1
+2025-04-01,Affiliate,United Kingdom,Europe,255.81,4
+2025-04-01,Affiliate,Germany,Europe,181.92,3
+2025-04-01,Affiliate,France,Europe,192.36,3
+2025-04-01,Affiliate,India,Asia Pacific,141.76,3
+2025-04-01,Affiliate,Australia,Asia Pacific,56.39,1
+2025-04-01,Affiliate,Brazil,Latin America,65.92,0
+2025-04-01,Affiliate,Japan,Asia Pacific,73.23,1
+2025-04-01,Affiliate,United Arab Emirates,Middle East,53.66,0
+2025-05-01,Paid Search,United States,North America,2649.86,23
+2025-05-01,Paid Search,Canada,North America,712.51,6
+2025-05-01,Paid Search,United Kingdom,Europe,838.04,8
+2025-05-01,Paid Search,Germany,Europe,510.32,6
+2025-05-01,Paid Search,France,Europe,334.98,3
+2025-05-01,Paid Search,India,Asia Pacific,1297.51,10
+2025-05-01,Paid Search,Australia,Asia Pacific,726.62,6
+2025-05-01,Paid Search,Brazil,Latin America,942.3,10
+2025-05-01,Paid Search,Japan,Asia Pacific,611.97,6
+2025-05-01,Paid Search,United Arab Emirates,Middle East,463.45,4
+2025-05-01,Paid Social,United States,North America,1896.26,19
+2025-05-01,Paid Social,Canada,North America,408.17,4
+2025-05-01,Paid Social,United Kingdom,Europe,201.93,2
+2025-05-01,Paid Social,Germany,Europe,608.49,6
+2025-05-01,Paid Social,France,Europe,601.57,6
+2025-05-01,Paid Social,India,Asia Pacific,674.07,7
+2025-05-01,Paid Social,Australia,Asia Pacific,416.56,4
+2025-05-01,Paid Social,Brazil,Latin America,93.91,1
+2025-05-01,Paid Social,Japan,Asia Pacific,104.41,1
+2025-05-01,Paid Social,United Arab Emirates,Middle East,259.13,3
+2025-05-01,Organic Search,United States,North America,176.18,13
+2025-05-01,Organic Search,Canada,North America,59.01,4
+2025-05-01,Organic Search,United Kingdom,Europe,99.82,7
+2025-05-01,Organic Search,Germany,Europe,72.17,5
+2025-05-01,Organic Search,France,Europe,11.37,1
+2025-05-01,Organic Search,India,Asia Pacific,66.97,5
+2025-05-01,Organic Search,Australia,Asia Pacific,39.24,3
+2025-05-01,Organic Search,Brazil,Latin America,23.01,2
+2025-05-01,Organic Search,Japan,Asia Pacific,20.71,2
+2025-05-01,Organic Search,United Arab Emirates,Middle East,31.2,2
+2025-05-01,Email,United States,North America,50.96,3
+2025-05-01,Email,Canada,North America,111.33,6
+2025-05-01,Email,United Kingdom,Europe,19.47,1
+2025-05-01,Email,Germany,Europe,0.0,0
+2025-05-01,Email,France,Europe,18.62,1
+2025-05-01,Email,India,Asia Pacific,31.93,2
+2025-05-01,Email,Australia,Asia Pacific,36.82,2
+2025-05-01,Email,Brazil,Latin America,50.03,3
+2025-05-01,Email,Japan,Asia Pacific,18.1,1
+2025-05-01,Email,United Arab Emirates,Middle East,17.49,1
+2025-05-01,Referral,United States,North America,371.1,12
+2025-05-01,Referral,Canada,North America,30.21,1
+2025-05-01,Referral,United Kingdom,Europe,99.95,3
+2025-05-01,Referral,Germany,Europe,86.72,3
+2025-05-01,Referral,France,Europe,32.21,1
+2025-05-01,Referral,India,Asia Pacific,0.0,0
+2025-05-01,Referral,Australia,Asia Pacific,61.8,2
+2025-05-01,Referral,Brazil,Latin America,31.24,1
+2025-05-01,Referral,Japan,Asia Pacific,56.57,2
+2025-05-01,Referral,United Arab Emirates,Middle East,25.91,1
+2025-05-01,Affiliate,United States,North America,430.69,7
+2025-05-01,Affiliate,Canada,North America,143.39,0
+2025-05-01,Affiliate,United Kingdom,Europe,241.7,4
+2025-05-01,Affiliate,Germany,Europe,117.02,2
+2025-05-01,Affiliate,France,Europe,40.34,0
+2025-05-01,Affiliate,India,Asia Pacific,275.32,4
+2025-05-01,Affiliate,Australia,Asia Pacific,58.33,1
+2025-05-01,Affiliate,Brazil,Latin America,132.84,2
+2025-05-01,Affiliate,Japan,Asia Pacific,60.64,1
+2025-05-01,Affiliate,United Arab Emirates,Middle East,110.23,0
+2025-06-01,Paid Search,United States,North America,2795.82,27
+2025-06-01,Paid Search,Canada,North America,724.49,7
+2025-06-01,Paid Search,United Kingdom,Europe,1057.23,10
+2025-06-01,Paid Search,Germany,Europe,958.19,9
+2025-06-01,Paid Search,France,Europe,430.74,4
+2025-06-01,Paid Search,India,Asia Pacific,565.61,6
+2025-06-01,Paid Search,Australia,Asia Pacific,759.12,7
+2025-06-01,Paid Search,Brazil,Latin America,290.63,3
+2025-06-01,Paid Search,Japan,Asia Pacific,295.97,3
+2025-06-01,Paid Search,United Arab Emirates,Middle East,207.34,2
+2025-06-01,Paid Social,United States,North America,2091.99,18
+2025-06-01,Paid Social,Canada,North America,186.77,2
+2025-06-01,Paid Social,United Kingdom,Europe,496.31,4
+2025-06-01,Paid Social,Germany,Europe,645.99,6
+2025-06-01,Paid Social,France,Europe,186.85,2
+2025-06-01,Paid Social,India,Asia Pacific,909.33,9
+2025-06-01,Paid Social,Australia,Asia Pacific,384.66,5
+2025-06-01,Paid Social,Brazil,Latin America,98.36,1
+2025-06-01,Paid Social,Japan,Asia Pacific,588.31,6
+2025-06-01,Paid Social,United Arab Emirates,Middle East,373.76,4
+2025-06-01,Organic Search,United States,North America,225.26,16
+2025-06-01,Organic Search,Canada,North America,83.32,6
+2025-06-01,Organic Search,United Kingdom,Europe,59.6,5
+2025-06-01,Organic Search,Germany,Europe,52.86,4
+2025-06-01,Organic Search,France,Europe,40.84,3
+2025-06-01,Organic Search,India,Asia Pacific,49.29,4
+2025-06-01,Organic Search,Australia,Asia Pacific,11.43,1
+2025-06-01,Organic Search,Brazil,Latin America,51.96,4
+2025-06-01,Organic Search,Japan,Asia Pacific,0.0,0
+2025-06-01,Organic Search,United Arab Emirates,Middle East,0.0,0
+2025-06-01,Email,United States,North America,131.15,7
+2025-06-01,Email,Canada,North America,35.39,2
+2025-06-01,Email,United Kingdom,Europe,0.0,0
+2025-06-01,Email,Germany,Europe,16.69,1
+2025-06-01,Email,France,Europe,17.35,1
+2025-06-01,Email,India,Asia Pacific,32.03,2
+2025-06-01,Email,Australia,Asia Pacific,38.08,2
+2025-06-01,Email,Brazil,Latin America,13.77,1
+2025-06-01,Email,Japan,Asia Pacific,0.0,0
+2025-06-01,Email,United Arab Emirates,Middle East,15.71,1
+2025-06-01,Referral,United States,North America,276.3,9
+2025-06-01,Referral,Canada,North America,23.29,1
+2025-06-01,Referral,United Kingdom,Europe,136.89,4
+2025-06-01,Referral,Germany,Europe,31.53,1
+2025-06-01,Referral,France,Europe,119.92,4
+2025-06-01,Referral,India,Asia Pacific,0.0,0
+2025-06-01,Referral,Australia,Asia Pacific,127.17,4
+2025-06-01,Referral,Brazil,Latin America,102.11,3
+2025-06-01,Referral,Japan,Asia Pacific,68.03,2
+2025-06-01,Referral,United Arab Emirates,Middle East,0.0,0
+2025-06-01,Affiliate,United States,North America,751.49,12
+2025-06-01,Affiliate,Canada,North America,26.1,0
+2025-06-01,Affiliate,United Kingdom,Europe,220.18,3
+2025-06-01,Affiliate,Germany,Europe,202.67,3
+2025-06-01,Affiliate,France,Europe,131.79,2
+2025-06-01,Affiliate,India,Asia Pacific,202.99,4
+2025-06-01,Affiliate,Australia,Asia Pacific,127.07,0
+2025-06-01,Affiliate,Brazil,Latin America,147.61,2
+2025-06-01,Affiliate,Japan,Asia Pacific,131.95,2
+2025-06-01,Affiliate,United Arab Emirates,Middle East,66.62,1
+2025-07-01,Paid Search,United States,North America,2214.25,17
+2025-07-01,Paid Search,Canada,North America,568.88,5
+2025-07-01,Paid Search,United Kingdom,Europe,420.7,4
+2025-07-01,Paid Search,Germany,Europe,705.62,6
+2025-07-01,Paid Search,France,Europe,232.21,2
+2025-07-01,Paid Search,India,Asia Pacific,986.59,9
+2025-07-01,Paid Search,Australia,Asia Pacific,107.3,1
+2025-07-01,Paid Search,Brazil,Latin America,437.52,4
+2025-07-01,Paid Search,Japan,Asia Pacific,277.45,3
+2025-07-01,Paid Search,United Arab Emirates,Middle East,136.84,1
+2025-07-01,Paid Social,United States,North America,1236.87,14
+2025-07-01,Paid Social,Canada,North America,172.32,2
+2025-07-01,Paid Social,United Kingdom,Europe,328.27,3
+2025-07-01,Paid Social,Germany,Europe,342.04,3
+2025-07-01,Paid Social,France,Europe,105.99,1
+2025-07-01,Paid Social,India,Asia Pacific,239.97,3
+2025-07-01,Paid Social,Australia,Asia Pacific,526.74,5
+2025-07-01,Paid Social,Brazil,Latin America,349.8,3
+2025-07-01,Paid Social,Japan,Asia Pacific,286.48,3
+2025-07-01,Paid Social,United Arab Emirates,Middle East,81.03,1
+2025-07-01,Organic Search,United States,North America,258.71,19
+2025-07-01,Organic Search,Canada,North America,64.24,5
+2025-07-01,Organic Search,United Kingdom,Europe,104.77,7
+2025-07-01,Organic Search,Germany,Europe,40.66,3
+2025-07-01,Organic Search,France,Europe,30.57,2
+2025-07-01,Organic Search,India,Asia Pacific,56.7,4
+2025-07-01,Organic Search,Australia,Asia Pacific,14.62,1
+2025-07-01,Organic Search,Brazil,Latin America,28.62,2
+2025-07-01,Organic Search,Japan,Asia Pacific,40.86,3
+2025-07-01,Organic Search,United Arab Emirates,Middle East,60.55,4
+2025-07-01,Email,United States,North America,59.45,4
+2025-07-01,Email,Canada,North America,39.23,3
+2025-07-01,Email,United Kingdom,Europe,17.12,1
+2025-07-01,Email,Germany,Europe,16.63,1
+2025-07-01,Email,France,Europe,0.0,0
+2025-07-01,Email,India,Asia Pacific,50.16,3
+2025-07-01,Email,Australia,Asia Pacific,32.76,2
+2025-07-01,Email,Brazil,Latin America,17.84,1
+2025-07-01,Email,Japan,Asia Pacific,54.62,3
+2025-07-01,Email,United Arab Emirates,Middle East,40.17,2
+2025-07-01,Referral,United States,North America,211.81,7
+2025-07-01,Referral,Canada,North America,75.36,2
+2025-07-01,Referral,United Kingdom,Europe,104.82,3
+2025-07-01,Referral,Germany,Europe,62.12,2
+2025-07-01,Referral,France,Europe,32.81,1
+2025-07-01,Referral,India,Asia Pacific,70.32,2
+2025-07-01,Referral,Australia,Asia Pacific,31.5,1
+2025-07-01,Referral,Brazil,Latin America,110.04,4
+2025-07-01,Referral,Japan,Asia Pacific,0.0,0
+2025-07-01,Referral,United Arab Emirates,Middle East,105.96,3
+2025-07-01,Affiliate,United States,North America,831.3,13
+2025-07-01,Affiliate,Canada,North America,142.27,2
+2025-07-01,Affiliate,United Kingdom,Europe,128.36,2
+2025-07-01,Affiliate,Germany,Europe,66.21,1
+2025-07-01,Affiliate,France,Europe,149.28,2
+2025-07-01,Affiliate,India,Asia Pacific,113.7,2
+2025-07-01,Affiliate,Australia,Asia Pacific,132.34,0
+2025-07-01,Affiliate,Brazil,Latin America,49.43,0
+2025-07-01,Affiliate,Japan,Asia Pacific,60.37,1
+2025-07-01,Affiliate,United Arab Emirates,Middle East,140.25,0
+2025-08-01,Paid Search,United States,North America,4567.91,37
+2025-08-01,Paid Search,Canada,North America,963.36,9
+2025-08-01,Paid Search,United Kingdom,Europe,833.32,7
+2025-08-01,Paid Search,Germany,Europe,654.25,5
+2025-08-01,Paid Search,France,Europe,443.17,4
+2025-08-01,Paid Search,India,Asia Pacific,544.17,5
+2025-08-01,Paid Search,Australia,Asia Pacific,449.74,4
+2025-08-01,Paid Search,Brazil,Latin America,717.26,6
+2025-08-01,Paid Search,Japan,Asia Pacific,521.15,5
+2025-08-01,Paid Search,United Arab Emirates,Middle East,393.22,3
+2025-08-01,Paid Social,United States,North America,1234.59,13
+2025-08-01,Paid Social,Canada,North America,392.64,4
+2025-08-01,Paid Social,United Kingdom,Europe,960.01,9
+2025-08-01,Paid Social,Germany,Europe,422.18,4
+2025-08-01,Paid Social,France,Europe,309.86,3
+2025-08-01,Paid Social,India,Asia Pacific,1023.1,10
+2025-08-01,Paid Social,Australia,Asia Pacific,424.08,4
+2025-08-01,Paid Social,Brazil,Latin America,94.53,1
+2025-08-01,Paid Social,Japan,Asia Pacific,213.29,2
+2025-08-01,Paid Social,United Arab Emirates,Middle East,366.09,4
+2025-08-01,Organic Search,United States,North America,250.75,19
+2025-08-01,Organic Search,Canada,North America,53.96,4
+2025-08-01,Organic Search,United Kingdom,Europe,76.02,5
+2025-08-01,Organic Search,Germany,Europe,65.99,5
+2025-08-01,Organic Search,France,Europe,56.78,4
+2025-08-01,Organic Search,India,Asia Pacific,173.25,11
+2025-08-01,Organic Search,Australia,Asia Pacific,24.34,2
+2025-08-01,Organic Search,Brazil,Latin America,49.34,4
+2025-08-01,Organic Search,Japan,Asia Pacific,62.11,4
+2025-08-01,Organic Search,United Arab Emirates,Middle East,60.84,4
+2025-08-01,Email,United States,North America,225.54,11
+2025-08-01,Email,Canada,North America,31.4,2
+2025-08-01,Email,United Kingdom,Europe,52.43,3
+2025-08-01,Email,Germany,Europe,15.97,1
+2025-08-01,Email,France,Europe,38.79,2
+2025-08-01,Email,India,Asia Pacific,53.11,3
+2025-08-01,Email,Australia,Asia Pacific,0.0,0
+2025-08-01,Email,Brazil,Latin America,0.0,0
+2025-08-01,Email,Japan,Asia Pacific,64.98,4
+2025-08-01,Email,United Arab Emirates,Middle East,0.0,0
+2025-08-01,Referral,United States,North America,371.33,12
+2025-08-01,Referral,Canada,North America,64.48,2
+2025-08-01,Referral,United Kingdom,Europe,61.8,2
+2025-08-01,Referral,Germany,Europe,92.63,3
+2025-08-01,Referral,France,Europe,23.97,1
+2025-08-01,Referral,India,Asia Pacific,126.93,4
+2025-08-01,Referral,Australia,Asia Pacific,30.9,1
+2025-08-01,Referral,Brazil,Latin America,128.41,4
+2025-08-01,Referral,Japan,Asia Pacific,72.47,2
+2025-08-01,Referral,United Arab Emirates,Middle East,71.03,2
+2025-08-01,Affiliate,United States,North America,724.28,11
+2025-08-01,Affiliate,Canada,North America,192.82,3
+2025-08-01,Affiliate,United Kingdom,Europe,120.92,2
+2025-08-01,Affiliate,Germany,Europe,173.59,3
+2025-08-01,Affiliate,France,Europe,77.26,1
+2025-08-01,Affiliate,India,Asia Pacific,136.38,2
+2025-08-01,Affiliate,Australia,Asia Pacific,103.87,0
+2025-08-01,Affiliate,Brazil,Latin America,68.73,0
+2025-08-01,Affiliate,Japan,Asia Pacific,329.88,5
+2025-08-01,Affiliate,United Arab Emirates,Middle East,60.57,1
+2025-09-01,Paid Search,United States,North America,3353.57,29
+2025-09-01,Paid Search,Canada,North America,391.28,4
+2025-09-01,Paid Search,United Kingdom,Europe,1368.38,12
+2025-09-01,Paid Search,Germany,Europe,985.33,8
+2025-09-01,Paid Search,France,Europe,216.86,2
+2025-09-01,Paid Search,India,Asia Pacific,762.84,7
+2025-09-01,Paid Search,Australia,Asia Pacific,728.03,7
+2025-09-01,Paid Search,Brazil,Latin America,757.45,6
+2025-09-01,Paid Search,Japan,Asia Pacific,932.04,8
+2025-09-01,Paid Search,United Arab Emirates,Middle East,758.09,7
+2025-09-01,Paid Social,United States,North America,2192.51,19
+2025-09-01,Paid Social,Canada,North America,305.65,3
+2025-09-01,Paid Social,United Kingdom,Europe,616.75,6
+2025-09-01,Paid Social,Germany,Europe,510.15,5
+2025-09-01,Paid Social,France,Europe,190.43,2
+2025-09-01,Paid Social,India,Asia Pacific,686.51,7
+2025-09-01,Paid Social,Australia,Asia Pacific,373.15,4
+2025-09-01,Paid Social,Brazil,Latin America,299.24,3
+2025-09-01,Paid Social,Japan,Asia Pacific,358.95,4
+2025-09-01,Paid Social,United Arab Emirates,Middle East,99.38,1
+2025-09-01,Organic Search,United States,North America,248.58,15
+2025-09-01,Organic Search,Canada,North America,58.48,5
+2025-09-01,Organic Search,United Kingdom,Europe,137.58,10
+2025-09-01,Organic Search,Germany,Europe,53.51,4
+2025-09-01,Organic Search,France,Europe,14.67,1
+2025-09-01,Organic Search,India,Asia Pacific,52.93,4
+2025-09-01,Organic Search,Australia,Asia Pacific,75.89,5
+2025-09-01,Organic Search,Brazil,Latin America,71.24,5
+2025-09-01,Organic Search,Japan,Asia Pacific,48.22,4
+2025-09-01,Organic Search,United Arab Emirates,Middle East,28.46,2
+2025-09-01,Email,United States,North America,111.27,6
+2025-09-01,Email,Canada,North America,32.68,2
+2025-09-01,Email,United Kingdom,Europe,34.75,2
+2025-09-01,Email,Germany,Europe,96.31,6
+2025-09-01,Email,France,Europe,0.0,0
+2025-09-01,Email,India,Asia Pacific,21.11,1
+2025-09-01,Email,Australia,Asia Pacific,19.57,1
+2025-09-01,Email,Brazil,Latin America,23.05,1
+2025-09-01,Email,Japan,Asia Pacific,36.61,2
+2025-09-01,Email,United Arab Emirates,Middle East,19.28,1
+2025-09-01,Referral,United States,North America,355.88,10
+2025-09-01,Referral,Canada,North America,177.1,5
+2025-09-01,Referral,United Kingdom,Europe,251.67,7
+2025-09-01,Referral,Germany,Europe,191.78,6
+2025-09-01,Referral,France,Europe,36.14,1
+2025-09-01,Referral,India,Asia Pacific,207.75,6
+2025-09-01,Referral,Australia,Asia Pacific,101.06,3
+2025-09-01,Referral,Brazil,Latin America,29.07,1
+2025-09-01,Referral,Japan,Asia Pacific,97.85,3
+2025-09-01,Referral,United Arab Emirates,Middle East,25.62,1
+2025-09-01,Affiliate,United States,North America,375.52,6
+2025-09-01,Affiliate,Canada,North America,179.4,3
+2025-09-01,Affiliate,United Kingdom,Europe,141.4,2
+2025-09-01,Affiliate,Germany,Europe,166.42,3
+2025-09-01,Affiliate,France,Europe,109.89,2
+2025-09-01,Affiliate,India,Asia Pacific,116.12,0
+2025-09-01,Affiliate,Australia,Asia Pacific,121.87,2
+2025-09-01,Affiliate,Brazil,Latin America,270.08,4
+2025-09-01,Affiliate,Japan,Asia Pacific,256.18,4
+2025-09-01,Affiliate,United Arab Emirates,Middle East,142.86,2
+2025-10-01,Paid Search,United States,North America,3309.57,29
+2025-10-01,Paid Search,Canada,North America,322.07,3
+2025-10-01,Paid Search,United Kingdom,Europe,1035.62,10
+2025-10-01,Paid Search,Germany,Europe,580.74,5
+2025-10-01,Paid Search,France,Europe,567.63,5
+2025-10-01,Paid Search,India,Asia Pacific,851.18,8
+2025-10-01,Paid Search,Australia,Asia Pacific,221.75,2
+2025-10-01,Paid Search,Brazil,Latin America,638.66,5
+2025-10-01,Paid Search,Japan,Asia Pacific,587.42,6
+2025-10-01,Paid Search,United Arab Emirates,Middle East,317.66,3
+2025-10-01,Paid Social,United States,North America,1418.0,13
+2025-10-01,Paid Social,Canada,North America,655.42,7
+2025-10-01,Paid Social,United Kingdom,Europe,376.62,4
+2025-10-01,Paid Social,Germany,Europe,655.6,6
+2025-10-01,Paid Social,France,Europe,885.16,8
+2025-10-01,Paid Social,India,Asia Pacific,505.1,5
+2025-10-01,Paid Social,Australia,Asia Pacific,719.72,6
+2025-10-01,Paid Social,Brazil,Latin America,630.66,6
+2025-10-01,Paid Social,Japan,Asia Pacific,706.28,7
+2025-10-01,Paid Social,United Arab Emirates,Middle East,190.34,2
+2025-10-01,Organic Search,United States,North America,186.03,13
+2025-10-01,Organic Search,Canada,North America,69.3,5
+2025-10-01,Organic Search,United Kingdom,Europe,28.35,2
+2025-10-01,Organic Search,Germany,Europe,45.46,3
+2025-10-01,Organic Search,France,Europe,22.48,2
+2025-10-01,Organic Search,India,Asia Pacific,22.88,2
+2025-10-01,Organic Search,Australia,Asia Pacific,49.37,4
+2025-10-01,Organic Search,Brazil,Latin America,75.94,5
+2025-10-01,Organic Search,Japan,Asia Pacific,66.08,5
+2025-10-01,Organic Search,United Arab Emirates,Middle East,48.6,4
+2025-10-01,Email,United States,North America,124.11,8
+2025-10-01,Email,Canada,North America,19.48,1
+2025-10-01,Email,United Kingdom,Europe,54.05,3
+2025-10-01,Email,Germany,Europe,17.22,1
+2025-10-01,Email,France,Europe,0.0,0
+2025-10-01,Email,India,Asia Pacific,57.51,3
+2025-10-01,Email,Australia,Asia Pacific,0.0,0
+2025-10-01,Email,Brazil,Latin America,35.58,2
+2025-10-01,Email,Japan,Asia Pacific,59.12,3
+2025-10-01,Email,United Arab Emirates,Middle East,34.66,2
+2025-10-01,Referral,United States,North America,360.66,14
+2025-10-01,Referral,Canada,North America,161.68,5
+2025-10-01,Referral,United Kingdom,Europe,68.86,2
+2025-10-01,Referral,Germany,Europe,118.53,4
+2025-10-01,Referral,France,Europe,33.08,1
+2025-10-01,Referral,India,Asia Pacific,131.01,4
+2025-10-01,Referral,Australia,Asia Pacific,104.71,3
+2025-10-01,Referral,Brazil,Latin America,32.62,1
+2025-10-01,Referral,Japan,Asia Pacific,28.97,1
+2025-10-01,Referral,United Arab Emirates,Middle East,34.84,1
+2025-10-01,Affiliate,United States,North America,867.52,12
+2025-10-01,Affiliate,Canada,North America,285.67,4
+2025-10-01,Affiliate,United Kingdom,Europe,443.82,8
+2025-10-01,Affiliate,Germany,Europe,333.82,5
+2025-10-01,Affiliate,France,Europe,175.99,3
+2025-10-01,Affiliate,India,Asia Pacific,296.57,5
+2025-10-01,Affiliate,Australia,Asia Pacific,64.95,1
+2025-10-01,Affiliate,Brazil,Latin America,223.37,3
+2025-10-01,Affiliate,Japan,Asia Pacific,209.68,3
+2025-10-01,Affiliate,United Arab Emirates,Middle East,279.35,4
+2025-11-01,Paid Search,United States,North America,6271.23,39
+2025-11-01,Paid Search,Canada,North America,1033.25,7
+2025-11-01,Paid Search,United Kingdom,Europe,1288.66,10
+2025-11-01,Paid Search,Germany,Europe,1784.46,13
+2025-11-01,Paid Search,France,Europe,1387.99,11
+2025-11-01,Paid Search,India,Asia Pacific,1510.5,13
+2025-11-01,Paid Search,Australia,Asia Pacific,1415.76,8
+2025-11-01,Paid Search,Brazil,Latin America,585.57,4
+2025-11-01,Paid Search,Japan,Asia Pacific,1271.88,9
+2025-11-01,Paid Search,United Arab Emirates,Middle East,246.58,2
+2025-11-01,Paid Social,United States,North America,3646.42,31
+2025-11-01,Paid Social,Canada,North America,962.7,8
+2025-11-01,Paid Social,United Kingdom,Europe,666.84,6
+2025-11-01,Paid Social,Germany,Europe,131.96,1
+2025-11-01,Paid Social,France,Europe,435.93,4
+2025-11-01,Paid Social,India,Asia Pacific,665.41,6
+2025-11-01,Paid Social,Australia,Asia Pacific,588.88,5
+2025-11-01,Paid Social,Brazil,Latin America,563.39,5
+2025-11-01,Paid Social,Japan,Asia Pacific,453.55,4
+2025-11-01,Paid Social,United Arab Emirates,Middle East,131.84,1
+2025-11-01,Organic Search,United States,North America,325.75,22
+2025-11-01,Organic Search,Canada,North America,113.91,9
+2025-11-01,Organic Search,United Kingdom,Europe,141.22,9
+2025-11-01,Organic Search,Germany,Europe,54.76,5
+2025-11-01,Organic Search,France,Europe,37.53,3
+2025-11-01,Organic Search,India,Asia Pacific,104.08,8
+2025-11-01,Organic Search,Australia,Asia Pacific,65.06,5
+2025-11-01,Organic Search,Brazil,Latin America,114.76,8
+2025-11-01,Organic Search,Japan,Asia Pacific,68.81,5
+2025-11-01,Organic Search,United Arab Emirates,Middle East,28.83,2
+2025-11-01,Email,United States,North America,340.78,17
+2025-11-01,Email,Canada,North America,77.88,5
+2025-11-01,Email,United Kingdom,Europe,44.2,3
+2025-11-01,Email,Germany,Europe,35.88,2
+2025-11-01,Email,France,Europe,34.11,2
+2025-11-01,Email,India,Asia Pacific,50.91,3
+2025-11-01,Email,Australia,Asia Pacific,40.52,2
+2025-11-01,Email,Brazil,Latin America,105.06,6
+2025-11-01,Email,Japan,Asia Pacific,35.34,2
+2025-11-01,Email,United Arab Emirates,Middle East,98.57,5
+2025-11-01,Referral,United States,North America,886.69,26
+2025-11-01,Referral,Canada,North America,62.28,2
+2025-11-01,Referral,United Kingdom,Europe,317.47,9
+2025-11-01,Referral,Germany,Europe,173.32,5
+2025-11-01,Referral,France,Europe,89.44,3
+2025-11-01,Referral,India,Asia Pacific,164.45,5
+2025-11-01,Referral,Australia,Asia Pacific,149.2,6
+2025-11-01,Referral,Brazil,Latin America,93.36,3
+2025-11-01,Referral,Japan,Asia Pacific,30.83,1
+2025-11-01,Referral,United Arab Emirates,Middle East,0.0,0
+2025-11-01,Affiliate,United States,North America,1114.24,16
+2025-11-01,Affiliate,Canada,North America,433.95,6
+2025-11-01,Affiliate,United Kingdom,Europe,274.99,4
+2025-11-01,Affiliate,Germany,Europe,147.87,2
+2025-11-01,Affiliate,France,Europe,61.83,1
+2025-11-01,Affiliate,India,Asia Pacific,191.24,3
+2025-11-01,Affiliate,Australia,Asia Pacific,307.34,5
+2025-11-01,Affiliate,Brazil,Latin America,63.4,1
+2025-11-01,Affiliate,Japan,Asia Pacific,237.41,3
+2025-11-01,Affiliate,United Arab Emirates,Middle East,206.15,3
+2025-12-01,Paid Search,United States,North America,4454.47,34
+2025-12-01,Paid Search,Canada,North America,638.14,5
+2025-12-01,Paid Search,United Kingdom,Europe,937.61,8
+2025-12-01,Paid Search,Germany,Europe,1182.59,10
+2025-12-01,Paid Search,France,Europe,992.65,8
+2025-12-01,Paid Search,India,Asia Pacific,1219.53,10
+2025-12-01,Paid Search,Australia,Asia Pacific,682.06,5
+2025-12-01,Paid Search,Brazil,Latin America,618.56,4
+2025-12-01,Paid Search,Japan,Asia Pacific,1270.58,10
+2025-12-01,Paid Search,United Arab Emirates,Middle East,453.3,4
+2025-12-01,Paid Social,United States,North America,2939.42,22
+2025-12-01,Paid Social,Canada,North America,798.48,7
+2025-12-01,Paid Social,United Kingdom,Europe,1080.01,9
+2025-12-01,Paid Social,Germany,Europe,863.78,6
+2025-12-01,Paid Social,France,Europe,368.36,3
+2025-12-01,Paid Social,India,Asia Pacific,689.73,6
+2025-12-01,Paid Social,Australia,Asia Pacific,1007.17,7
+2025-12-01,Paid Social,Brazil,Latin America,859.08,7
+2025-12-01,Paid Social,Japan,Asia Pacific,735.67,6
+2025-12-01,Paid Social,United Arab Emirates,Middle East,226.62,2
+2025-12-01,Organic Search,United States,North America,305.5,24
+2025-12-01,Organic Search,Canada,North America,51.94,4
+2025-12-01,Organic Search,United Kingdom,Europe,146.32,10
+2025-12-01,Organic Search,Germany,Europe,104.9,7
+2025-12-01,Organic Search,France,Europe,86.37,6
+2025-12-01,Organic Search,India,Asia Pacific,90.66,7
+2025-12-01,Organic Search,Australia,Asia Pacific,54.33,4
+2025-12-01,Organic Search,Brazil,Latin America,56.44,5
+2025-12-01,Organic Search,Japan,Asia Pacific,79.04,6
+2025-12-01,Organic Search,United Arab Emirates,Middle East,30.6,2
+2025-12-01,Email,United States,North America,173.36,8
+2025-12-01,Email,Canada,North America,52.9,3
+2025-12-01,Email,United Kingdom,Europe,50.39,3
+2025-12-01,Email,Germany,Europe,18.02,1
+2025-12-01,Email,France,Europe,28.38,2
+2025-12-01,Email,India,Asia Pacific,57.29,3
+2025-12-01,Email,Australia,Asia Pacific,14.96,1
+2025-12-01,Email,Brazil,Latin America,73.27,4
+2025-12-01,Email,Japan,Asia Pacific,17.69,1
+2025-12-01,Email,United Arab Emirates,Middle East,21.6,1
+2025-12-01,Referral,United States,North America,559.55,17
+2025-12-01,Referral,Canada,North America,93.47,3
+2025-12-01,Referral,United Kingdom,Europe,66.08,2
+2025-12-01,Referral,Germany,Europe,88.03,3
+2025-12-01,Referral,France,Europe,0.0,0
+2025-12-01,Referral,India,Asia Pacific,364.23,11
+2025-12-01,Referral,Australia,Asia Pacific,94.71,3
+2025-12-01,Referral,Brazil,Latin America,89.95,3
+2025-12-01,Referral,Japan,Asia Pacific,136.58,4
+2025-12-01,Referral,United Arab Emirates,Middle East,70.19,2
+2025-12-01,Affiliate,United States,North America,883.15,13
+2025-12-01,Affiliate,Canada,North America,184.58,3
+2025-12-01,Affiliate,United Kingdom,Europe,132.59,2
+2025-12-01,Affiliate,Germany,Europe,304.32,5
+2025-12-01,Affiliate,France,Europe,67.07,1
+2025-12-01,Affiliate,India,Asia Pacific,349.7,6
+2025-12-01,Affiliate,Australia,Asia Pacific,137.82,2
+2025-12-01,Affiliate,Brazil,Latin America,69.07,1
+2025-12-01,Affiliate,Japan,Asia Pacific,355.43,5
+2025-12-01,Affiliate,United Arab Emirates,Middle East,212.28,3
+2026-01-01,Paid Search,United States,North America,3238.15,27
+2026-01-01,Paid Search,Canada,North America,686.92,7
+2026-01-01,Paid Search,United Kingdom,Europe,749.85,6
+2026-01-01,Paid Search,Germany,Europe,673.93,6
+2026-01-01,Paid Search,France,Europe,928.17,8
+2026-01-01,Paid Search,India,Asia Pacific,1602.03,15
+2026-01-01,Paid Search,Australia,Asia Pacific,794.76,7
+2026-01-01,Paid Search,Brazil,Latin America,358.03,3
+2026-01-01,Paid Search,Japan,Asia Pacific,332.35,3
+2026-01-01,Paid Search,United Arab Emirates,Middle East,364.65,3
+2026-01-01,Paid Social,United States,North America,2451.34,24
+2026-01-01,Paid Social,Canada,North America,471.08,6
+2026-01-01,Paid Social,United Kingdom,Europe,404.7,4
+2026-01-01,Paid Social,Germany,Europe,820.82,7
+2026-01-01,Paid Social,France,Europe,343.99,3
+2026-01-01,Paid Social,India,Asia Pacific,638.01,6
+2026-01-01,Paid Social,Australia,Asia Pacific,368.21,4
+2026-01-01,Paid Social,Brazil,Latin America,222.21,2
+2026-01-01,Paid Social,Japan,Asia Pacific,375.5,3
+2026-01-01,Paid Social,United Arab Emirates,Middle East,568.28,5
+2026-01-01,Organic Search,United States,North America,254.87,20
+2026-01-01,Organic Search,Canada,North America,26.73,2
+2026-01-01,Organic Search,United Kingdom,Europe,88.19,6
+2026-01-01,Organic Search,Germany,Europe,0.0,0
+2026-01-01,Organic Search,France,Europe,110.94,8
+2026-01-01,Organic Search,India,Asia Pacific,152.39,10
+2026-01-01,Organic Search,Australia,Asia Pacific,67.73,5
+2026-01-01,Organic Search,Brazil,Latin America,129.02,9
+2026-01-01,Organic Search,Japan,Asia Pacific,56.16,4
+2026-01-01,Organic Search,United Arab Emirates,Middle East,16.99,1
+2026-01-01,Email,United States,North America,131.04,7
+2026-01-01,Email,Canada,North America,16.69,1
+2026-01-01,Email,United Kingdom,Europe,0.0,0
+2026-01-01,Email,Germany,Europe,67.6,3
+2026-01-01,Email,France,Europe,50.26,3
+2026-01-01,Email,India,Asia Pacific,76.41,5
+2026-01-01,Email,Australia,Asia Pacific,0.0,0
+2026-01-01,Email,Brazil,Latin America,34.83,2
+2026-01-01,Email,Japan,Asia Pacific,33.3,2
+2026-01-01,Email,United Arab Emirates,Middle East,15.99,1
+2026-01-01,Referral,United States,North America,570.66,19
+2026-01-01,Referral,Canada,North America,157.11,5
+2026-01-01,Referral,United Kingdom,Europe,29.32,1
+2026-01-01,Referral,Germany,Europe,109.03,3
+2026-01-01,Referral,France,Europe,91.87,3
+2026-01-01,Referral,India,Asia Pacific,229.18,7
+2026-01-01,Referral,Australia,Asia Pacific,69.9,2
+2026-01-01,Referral,Brazil,Latin America,165.48,6
+2026-01-01,Referral,Japan,Asia Pacific,90.53,3
+2026-01-01,Referral,United Arab Emirates,Middle East,0.0,0
+2026-01-01,Affiliate,United States,North America,882.1,14
+2026-01-01,Affiliate,Canada,North America,134.38,0
+2026-01-01,Affiliate,United Kingdom,Europe,135.26,2
+2026-01-01,Affiliate,Germany,Europe,291.55,5
+2026-01-01,Affiliate,France,Europe,68.04,1
+2026-01-01,Affiliate,India,Asia Pacific,216.11,3
+2026-01-01,Affiliate,Australia,Asia Pacific,182.97,3
+2026-01-01,Affiliate,Brazil,Latin America,131.54,0
+2026-01-01,Affiliate,Japan,Asia Pacific,65.18,1
+2026-01-01,Affiliate,United Arab Emirates,Middle East,141.53,2
+2026-02-01,Paid Search,United States,North America,3017.36,27
+2026-02-01,Paid Search,Canada,North America,1000.75,9
+2026-02-01,Paid Search,United Kingdom,Europe,1093.28,9
+2026-02-01,Paid Search,Germany,Europe,734.73,7
+2026-02-01,Paid Search,France,Europe,506.43,5
+2026-02-01,Paid Search,India,Asia Pacific,1102.45,10
+2026-02-01,Paid Search,Australia,Asia Pacific,602.7,5
+2026-02-01,Paid Search,Brazil,Latin America,390.48,3
+2026-02-01,Paid Search,Japan,Asia Pacific,810.87,7
+2026-02-01,Paid Search,United Arab Emirates,Middle East,899.3,7
+2026-02-01,Paid Social,United States,North America,1826.14,15
+2026-02-01,Paid Social,Canada,North America,331.2,3
+2026-02-01,Paid Social,United Kingdom,Europe,273.47,3
+2026-02-01,Paid Social,Germany,Europe,322.47,3
+2026-02-01,Paid Social,France,Europe,211.45,2
+2026-02-01,Paid Social,India,Asia Pacific,1261.63,10
+2026-02-01,Paid Social,Australia,Asia Pacific,349.16,4
+2026-02-01,Paid Social,Brazil,Latin America,108.83,1
+2026-02-01,Paid Social,Japan,Asia Pacific,192.49,2
+2026-02-01,Paid Social,United Arab Emirates,Middle East,326.3,3
+2026-02-01,Organic Search,United States,North America,350.3,22
+2026-02-01,Organic Search,Canada,North America,63.31,6
+2026-02-01,Organic Search,United Kingdom,Europe,66.56,5
+2026-02-01,Organic Search,Germany,Europe,107.63,7
+2026-02-01,Organic Search,France,Europe,60.52,4
+2026-02-01,Organic Search,India,Asia Pacific,122.76,9
+2026-02-01,Organic Search,Australia,Asia Pacific,60.13,4
+2026-02-01,Organic Search,Brazil,Latin America,11.85,1
+2026-02-01,Organic Search,Japan,Asia Pacific,62.97,5
+2026-02-01,Organic Search,United Arab Emirates,Middle East,99.51,7
+2026-02-01,Email,United States,North America,86.6,6
+2026-02-01,Email,Canada,North America,18.07,1
+2026-02-01,Email,United Kingdom,Europe,40.08,2
+2026-02-01,Email,Germany,Europe,77.14,4
+2026-02-01,Email,France,Europe,0.0,0
+2026-02-01,Email,India,Asia Pacific,89.35,5
+2026-02-01,Email,Australia,Asia Pacific,56.93,3
+2026-02-01,Email,Brazil,Latin America,57.38,3
+2026-02-01,Email,Japan,Asia Pacific,16.15,1
+2026-02-01,Email,United Arab Emirates,Middle East,18.78,1
+2026-02-01,Referral,United States,North America,461.27,14
+2026-02-01,Referral,Canada,North America,38.97,1
+2026-02-01,Referral,United Kingdom,Europe,123.24,4
+2026-02-01,Referral,Germany,Europe,59.41,2
+2026-02-01,Referral,France,Europe,0.0,0
+2026-02-01,Referral,India,Asia Pacific,145.84,4
+2026-02-01,Referral,Australia,Asia Pacific,29.94,1
+2026-02-01,Referral,Brazil,Latin America,63.95,2
+2026-02-01,Referral,Japan,Asia Pacific,104.32,3
+2026-02-01,Referral,United Arab Emirates,Middle East,30.73,1
+2026-02-01,Affiliate,United States,North America,720.41,12
+2026-02-01,Affiliate,Canada,North America,124.94,2
+2026-02-01,Affiliate,United Kingdom,Europe,217.88,3
+2026-02-01,Affiliate,Germany,Europe,129.06,2
+2026-02-01,Affiliate,France,Europe,73.48,1
+2026-02-01,Affiliate,India,Asia Pacific,108.96,2
+2026-02-01,Affiliate,Australia,Asia Pacific,136.31,2
+2026-02-01,Affiliate,Brazil,Latin America,121.01,2
+2026-02-01,Affiliate,Japan,Asia Pacific,139.38,2
+2026-02-01,Affiliate,United Arab Emirates,Middle East,33.05,0
+2026-03-01,Paid Search,United States,North America,3809.45,33
+2026-03-01,Paid Search,Canada,North America,723.03,7
+2026-03-01,Paid Search,United Kingdom,Europe,981.78,8
+2026-03-01,Paid Search,Germany,Europe,805.84,7
+2026-03-01,Paid Search,France,Europe,478.05,4
+2026-03-01,Paid Search,India,Asia Pacific,342.93,3
+2026-03-01,Paid Search,Australia,Asia Pacific,249.31,2
+2026-03-01,Paid Search,Brazil,Latin America,639.9,6
+2026-03-01,Paid Search,Japan,Asia Pacific,848.45,7
+2026-03-01,Paid Search,United Arab Emirates,Middle East,780.61,7
+2026-03-01,Paid Social,United States,North America,2376.94,22
+2026-03-01,Paid Social,Canada,North America,557.08,5
+2026-03-01,Paid Social,United Kingdom,Europe,544.84,5
+2026-03-01,Paid Social,Germany,Europe,1181.9,12
+2026-03-01,Paid Social,France,Europe,461.31,4
+2026-03-01,Paid Social,India,Asia Pacific,317.58,3
+2026-03-01,Paid Social,Australia,Asia Pacific,394.68,3
+2026-03-01,Paid Social,Brazil,Latin America,442.14,5
+2026-03-01,Paid Social,Japan,Asia Pacific,830.62,8
+2026-03-01,Paid Social,United Arab Emirates,Middle East,210.28,2
+2026-03-01,Organic Search,United States,North America,401.44,36
+2026-03-01,Organic Search,Canada,North America,152.15,10
+2026-03-01,Organic Search,United Kingdom,Europe,87.58,6
+2026-03-01,Organic Search,Germany,Europe,120.94,9
+2026-03-01,Organic Search,France,Europe,35.34,2
+2026-03-01,Organic Search,India,Asia Pacific,79.23,6
+2026-03-01,Organic Search,Australia,Asia Pacific,95.41,7
+2026-03-01,Organic Search,Brazil,Latin America,73.17,5
+2026-03-01,Organic Search,Japan,Asia Pacific,58.73,4
+2026-03-01,Organic Search,United Arab Emirates,Middle East,50.41,4
+2026-03-01,Email,United States,North America,54.56,3
+2026-03-01,Email,Canada,North America,52.23,3
+2026-03-01,Email,United Kingdom,Europe,36.94,2
+2026-03-01,Email,Germany,Europe,16.91,1
+2026-03-01,Email,France,Europe,0.0,0
+2026-03-01,Email,India,Asia Pacific,154.24,7
+2026-03-01,Email,Australia,Asia Pacific,17.01,1
+2026-03-01,Email,Brazil,Latin America,76.45,4
+2026-03-01,Email,Japan,Asia Pacific,37.04,2
+2026-03-01,Email,United Arab Emirates,Middle East,33.1,2
+2026-03-01,Referral,United States,North America,748.98,21
+2026-03-01,Referral,Canada,North America,96.75,3
+2026-03-01,Referral,United Kingdom,Europe,156.37,6
+2026-03-01,Referral,Germany,Europe,146.56,5
+2026-03-01,Referral,France,Europe,86.17,3
+2026-03-01,Referral,India,Asia Pacific,171.72,5
+2026-03-01,Referral,Australia,Asia Pacific,89.57,3
+2026-03-01,Referral,Brazil,Latin America,102.52,3
+2026-03-01,Referral,Japan,Asia Pacific,36.19,1
+2026-03-01,Referral,United Arab Emirates,Middle East,27.03,1
+2026-03-01,Affiliate,United States,North America,695.36,10
+2026-03-01,Affiliate,Canada,North America,143.07,3
+2026-03-01,Affiliate,United Kingdom,Europe,586.35,8
+2026-03-01,Affiliate,Germany,Europe,346.87,5
+2026-03-01,Affiliate,France,Europe,133.55,2
+2026-03-01,Affiliate,India,Asia Pacific,71.47,1
+2026-03-01,Affiliate,Australia,Asia Pacific,279.6,4
+2026-03-01,Affiliate,Brazil,Latin America,60.28,1
+2026-03-01,Affiliate,Japan,Asia Pacific,65.08,1
+2026-03-01,Affiliate,United Arab Emirates,Middle East,64.93,1
+2026-04-01,Paid Search,United States,North America,2652.24,25
+2026-04-01,Paid Search,Canada,North America,1330.4,11
+2026-04-01,Paid Search,United Kingdom,Europe,1384.03,12
+2026-04-01,Paid Search,Germany,Europe,318.25,3
+2026-04-01,Paid Search,France,Europe,502.61,5
+2026-04-01,Paid Search,India,Asia Pacific,896.16,7
+2026-04-01,Paid Search,Australia,Asia Pacific,282.32,3
+2026-04-01,Paid Search,Brazil,Latin America,622.43,6
+2026-04-01,Paid Search,Japan,Asia Pacific,890.08,8
+2026-04-01,Paid Search,United Arab Emirates,Middle East,243.7,2
+2026-04-01,Paid Social,United States,North America,1234.81,13
+2026-04-01,Paid Social,Canada,North America,1304.98,10
+2026-04-01,Paid Social,United Kingdom,Europe,506.46,5
+2026-04-01,Paid Social,Germany,Europe,225.93,2
+2026-04-01,Paid Social,France,Europe,548.99,5
+2026-04-01,Paid Social,India,Asia Pacific,658.3,6
+2026-04-01,Paid Social,Australia,Asia Pacific,727.96,6
+2026-04-01,Paid Social,Brazil,Latin America,128.23,1
+2026-04-01,Paid Social,Japan,Asia Pacific,669.06,6
+2026-04-01,Paid Social,United Arab Emirates,Middle East,292.14,3
+2026-04-01,Organic Search,United States,North America,457.4,29
+2026-04-01,Organic Search,Canada,North America,93.28,6
+2026-04-01,Organic Search,United Kingdom,Europe,67.42,5
+2026-04-01,Organic Search,Germany,Europe,115.42,8
+2026-04-01,Organic Search,France,Europe,98.5,7
+2026-04-01,Organic Search,India,Asia Pacific,128.92,9
+2026-04-01,Organic Search,Australia,Asia Pacific,54.91,4
+2026-04-01,Organic Search,Brazil,Latin America,36.5,3
+2026-04-01,Organic Search,Japan,Asia Pacific,74.31,5
+2026-04-01,Organic Search,United Arab Emirates,Middle East,30.15,2
+2026-04-01,Email,United States,North America,95.53,5
+2026-04-01,Email,Canada,North America,57.33,3
+2026-04-01,Email,United Kingdom,Europe,23.23,1
+2026-04-01,Email,Germany,Europe,41.86,2
+2026-04-01,Email,France,Europe,34.32,2
+2026-04-01,Email,India,Asia Pacific,70.82,4
+2026-04-01,Email,Australia,Asia Pacific,64.72,3
+2026-04-01,Email,Brazil,Latin America,44.19,2
+2026-04-01,Email,Japan,Asia Pacific,35.35,2
+2026-04-01,Email,United Arab Emirates,Middle East,79.5,4
+2026-04-01,Referral,United States,North America,503.08,16
+2026-04-01,Referral,Canada,North America,106.16,4
+2026-04-01,Referral,United Kingdom,Europe,266.77,7
+2026-04-01,Referral,Germany,Europe,37.78,1
+2026-04-01,Referral,France,Europe,103.37,3
+2026-04-01,Referral,India,Asia Pacific,230.71,6
+2026-04-01,Referral,Australia,Asia Pacific,89.76,3
+2026-04-01,Referral,Brazil,Latin America,160.3,5
+2026-04-01,Referral,Japan,Asia Pacific,58.4,2
+2026-04-01,Referral,United Arab Emirates,Middle East,88.44,3
+2026-04-01,Affiliate,United States,North America,1319.2,19
+2026-04-01,Affiliate,Canada,North America,409.14,6
+2026-04-01,Affiliate,United Kingdom,Europe,226.7,3
+2026-04-01,Affiliate,Germany,Europe,122.77,0
+2026-04-01,Affiliate,France,Europe,135.93,2
+2026-04-01,Affiliate,India,Asia Pacific,265.65,4
+2026-04-01,Affiliate,Australia,Asia Pacific,82.17,0
+2026-04-01,Affiliate,Brazil,Latin America,193.04,3
+2026-04-01,Affiliate,Japan,Asia Pacific,259.88,4
+2026-04-01,Affiliate,United Arab Emirates,Middle East,114.55,0
+2026-05-01,Paid Search,United States,North America,3128.82,31
+2026-05-01,Paid Search,Canada,North America,867.23,8
+2026-05-01,Paid Search,United Kingdom,Europe,715.7,6
+2026-05-01,Paid Search,Germany,Europe,505.83,5
+2026-05-01,Paid Search,France,Europe,849.22,8
+2026-05-01,Paid Search,India,Asia Pacific,921.36,8
+2026-05-01,Paid Search,Australia,Asia Pacific,1284.1,10
+2026-05-01,Paid Search,Brazil,Latin America,668.0,6
+2026-05-01,Paid Search,Japan,Asia Pacific,531.85,5
+2026-05-01,Paid Search,United Arab Emirates,Middle East,465.74,4
+2026-05-01,Paid Social,United States,North America,2673.36,27
+2026-05-01,Paid Social,Canada,North America,259.11,2
+2026-05-01,Paid Social,United Kingdom,Europe,1005.77,9
+2026-05-01,Paid Social,Germany,Europe,338.49,3
+2026-05-01,Paid Social,France,Europe,329.5,4
+2026-05-01,Paid Social,India,Asia Pacific,1082.24,9
+2026-05-01,Paid Social,Australia,Asia Pacific,584.25,5
+2026-05-01,Paid Social,Brazil,Latin America,444.48,4
+2026-05-01,Paid Social,Japan,Asia Pacific,248.99,2
+2026-05-01,Paid Social,United Arab Emirates,Middle East,395.31,3
+2026-05-01,Organic Search,United States,North America,537.71,35
+2026-05-01,Organic Search,Canada,North America,74.92,5
+2026-05-01,Organic Search,United Kingdom,Europe,128.68,9
+2026-05-01,Organic Search,Germany,Europe,98.9,7
+2026-05-01,Organic Search,France,Europe,13.66,1
+2026-05-01,Organic Search,India,Asia Pacific,64.24,5
+2026-05-01,Organic Search,Australia,Asia Pacific,67.78,5
+2026-05-01,Organic Search,Brazil,Latin America,107.65,8
+2026-05-01,Organic Search,Japan,Asia Pacific,104.25,7
+2026-05-01,Organic Search,United Arab Emirates,Middle East,59.08,4
+2026-05-01,Email,United States,North America,198.22,12
+2026-05-01,Email,Canada,North America,20.69,1
+2026-05-01,Email,United Kingdom,Europe,39.71,2
+2026-05-01,Email,Germany,Europe,73.9,4
+2026-05-01,Email,France,Europe,39.85,2
+2026-05-01,Email,India,Asia Pacific,19.44,1
+2026-05-01,Email,Australia,Asia Pacific,21.99,1
+2026-05-01,Email,Brazil,Latin America,17.64,1
+2026-05-01,Email,Japan,Asia Pacific,20.4,1
+2026-05-01,Email,United Arab Emirates,Middle East,0.0,0
+2026-05-01,Referral,United States,North America,615.38,20
+2026-05-01,Referral,Canada,North America,96.98,3
+2026-05-01,Referral,United Kingdom,Europe,215.39,6
+2026-05-01,Referral,Germany,Europe,230.31,6
+2026-05-01,Referral,France,Europe,229.1,8
+2026-05-01,Referral,India,Asia Pacific,167.98,5
+2026-05-01,Referral,Australia,Asia Pacific,82.75,3
+2026-05-01,Referral,Brazil,Latin America,64.65,2
+2026-05-01,Referral,Japan,Asia Pacific,102.85,3
+2026-05-01,Referral,United Arab Emirates,Middle East,129.59,4
+2026-05-01,Affiliate,United States,North America,1112.16,20
+2026-05-01,Affiliate,Canada,North America,219.11,4
+2026-05-01,Affiliate,United Kingdom,Europe,320.85,6
+2026-05-01,Affiliate,Germany,Europe,193.93,3
+2026-05-01,Affiliate,France,Europe,123.38,2
+2026-05-01,Affiliate,India,Asia Pacific,375.92,5
+2026-05-01,Affiliate,Australia,Asia Pacific,142.75,2
+2026-05-01,Affiliate,Brazil,Latin America,211.59,3
+2026-05-01,Affiliate,Japan,Asia Pacific,149.48,2
+2026-05-01,Affiliate,United Arab Emirates,Middle East,186.78,3
+2026-06-01,Paid Search,United States,North America,4587.36,40
+2026-06-01,Paid Search,Canada,North America,1052.48,8
+2026-06-01,Paid Search,United Kingdom,Europe,1224.33,13
+2026-06-01,Paid Search,Germany,Europe,846.22,7
+2026-06-01,Paid Search,France,Europe,522.37,5
+2026-06-01,Paid Search,India,Asia Pacific,1134.79,11
+2026-06-01,Paid Search,Australia,Asia Pacific,496.31,4
+2026-06-01,Paid Search,Brazil,Latin America,396.86,4
+2026-06-01,Paid Search,Japan,Asia Pacific,582.24,6
+2026-06-01,Paid Search,United Arab Emirates,Middle East,524.92,5
+2026-06-01,Paid Social,United States,North America,1748.7,14
+2026-06-01,Paid Social,Canada,North America,634.62,6
+2026-06-01,Paid Social,United Kingdom,Europe,628.47,5
+2026-06-01,Paid Social,Germany,Europe,612.88,5
+2026-06-01,Paid Social,France,Europe,510.89,5
+2026-06-01,Paid Social,India,Asia Pacific,1355.44,13
+2026-06-01,Paid Social,Australia,Asia Pacific,553.2,5
+2026-06-01,Paid Social,Brazil,Latin America,104.02,1
+2026-06-01,Paid Social,Japan,Asia Pacific,584.22,5
+2026-06-01,Paid Social,United Arab Emirates,Middle East,222.6,2
+2026-06-01,Organic Search,United States,North America,402.62,22
+2026-06-01,Organic Search,Canada,North America,39.39,3
+2026-06-01,Organic Search,United Kingdom,Europe,78.92,5
+2026-06-01,Organic Search,Germany,Europe,97.35,7
+2026-06-01,Organic Search,France,Europe,73.23,5
+2026-06-01,Organic Search,India,Asia Pacific,153.59,9
+2026-06-01,Organic Search,Australia,Asia Pacific,95.88,6
+2026-06-01,Organic Search,Brazil,Latin America,15.0,1
+2026-06-01,Organic Search,Japan,Asia Pacific,137.77,8
+2026-06-01,Organic Search,United Arab Emirates,Middle East,52.76,4
+2026-06-01,Email,United States,North America,185.79,8
+2026-06-01,Email,Canada,North America,29.42,2
+2026-06-01,Email,United Kingdom,Europe,51.74,3
+2026-06-01,Email,Germany,Europe,68.4,4
+2026-06-01,Email,France,Europe,59.43,3
+2026-06-01,Email,India,Asia Pacific,35.84,2
+2026-06-01,Email,Australia,Asia Pacific,39.9,2
+2026-06-01,Email,Brazil,Latin America,67.24,4
+2026-06-01,Email,Japan,Asia Pacific,20.24,1
+2026-06-01,Email,United Arab Emirates,Middle East,35.51,2
+2026-06-01,Referral,United States,North America,291.13,10
+2026-06-01,Referral,Canada,North America,60.18,2
+2026-06-01,Referral,United Kingdom,Europe,188.1,5
+2026-06-01,Referral,Germany,Europe,434.58,12
+2026-06-01,Referral,France,Europe,110.23,3
+2026-06-01,Referral,India,Asia Pacific,175.72,5
+2026-06-01,Referral,Australia,Asia Pacific,30.52,1
+2026-06-01,Referral,Brazil,Latin America,124.85,4
+2026-06-01,Referral,Japan,Asia Pacific,60.22,2
+2026-06-01,Referral,United Arab Emirates,Middle East,69.47,2
+2026-06-01,Affiliate,United States,North America,501.79,7
+2026-06-01,Affiliate,Canada,North America,428.0,6
+2026-06-01,Affiliate,United Kingdom,Europe,65.9,1
+2026-06-01,Affiliate,Germany,Europe,244.5,4
+2026-06-01,Affiliate,France,Europe,192.43,3
+2026-06-01,Affiliate,India,Asia Pacific,277.88,4
+2026-06-01,Affiliate,Australia,Asia Pacific,138.56,2
+2026-06-01,Affiliate,Brazil,Latin America,67.75,1
+2026-06-01,Affiliate,Japan,Asia Pacific,196.16,3
+2026-06-01,Affiliate,United Arab Emirates,Middle East,301.39,4
+2026-07-01,Paid Search,United States,North America,4760.86,37
+2026-07-01,Paid Search,Canada,North America,732.01,7
+2026-07-01,Paid Search,United Kingdom,Europe,1031.3,9
+2026-07-01,Paid Search,Germany,Europe,1123.12,10
+2026-07-01,Paid Search,France,Europe,906.37,8
+2026-07-01,Paid Search,India,Asia Pacific,1202.93,9
+2026-07-01,Paid Search,Australia,Asia Pacific,967.53,9
+2026-07-01,Paid Search,Brazil,Latin America,551.72,5
+2026-07-01,Paid Search,Japan,Asia Pacific,1150.65,9
+2026-07-01,Paid Search,United Arab Emirates,Middle East,453.16,4
+2026-07-01,Paid Social,United States,North America,2886.25,24
+2026-07-01,Paid Social,Canada,North America,318.88,3
+2026-07-01,Paid Social,United Kingdom,Europe,499.2,4
+2026-07-01,Paid Social,Germany,Europe,758.72,7
+2026-07-01,Paid Social,France,Europe,953.87,11
+2026-07-01,Paid Social,India,Asia Pacific,421.09,4
+2026-07-01,Paid Social,Australia,Asia Pacific,343.64,4
+2026-07-01,Paid Social,Brazil,Latin America,439.44,4
+2026-07-01,Paid Social,Japan,Asia Pacific,537.82,5
+2026-07-01,Paid Social,United Arab Emirates,Middle East,126.09,1
+2026-07-01,Organic Search,United States,North America,341.88,24
+2026-07-01,Organic Search,Canada,North America,115.08,8
+2026-07-01,Organic Search,United Kingdom,Europe,206.21,13
+2026-07-01,Organic Search,Germany,Europe,47.7,3
+2026-07-01,Organic Search,France,Europe,79.64,5
+2026-07-01,Organic Search,India,Asia Pacific,118.45,9
+2026-07-01,Organic Search,Australia,Asia Pacific,44.48,4
+2026-07-01,Organic Search,Brazil,Latin America,49.15,3
+2026-07-01,Organic Search,Japan,Asia Pacific,99.51,7
+2026-07-01,Organic Search,United Arab Emirates,Middle East,46.07,3
+2026-07-01,Email,United States,North America,158.68,10
+2026-07-01,Email,Canada,North America,86.74,5
+2026-07-01,Email,United Kingdom,Europe,57.96,3
+2026-07-01,Email,Germany,Europe,76.82,4
+2026-07-01,Email,France,Europe,66.28,3
+2026-07-01,Email,India,Asia Pacific,70.95,4
+2026-07-01,Email,Australia,Asia Pacific,17.55,1
+2026-07-01,Email,Brazil,Latin America,40.2,2
+2026-07-01,Email,Japan,Asia Pacific,57.87,4
+2026-07-01,Email,United Arab Emirates,Middle East,18.0,1
+2026-07-01,Referral,United States,North America,384.92,14
+2026-07-01,Referral,Canada,North America,144.38,5
+2026-07-01,Referral,United Kingdom,Europe,65.47,2
+2026-07-01,Referral,Germany,Europe,268.79,7
+2026-07-01,Referral,France,Europe,155.32,5
+2026-07-01,Referral,India,Asia Pacific,284.49,10
+2026-07-01,Referral,Australia,Asia Pacific,96.06,3
+2026-07-01,Referral,Brazil,Latin America,151.07,4
+2026-07-01,Referral,Japan,Asia Pacific,226.19,7
+2026-07-01,Referral,United Arab Emirates,Middle East,34.31,1
+2026-07-01,Affiliate,United States,North America,1084.89,15
+2026-07-01,Affiliate,Canada,North America,431.21,6
+2026-07-01,Affiliate,United Kingdom,Europe,218.22,3
+2026-07-01,Affiliate,Germany,Europe,200.73,3
+2026-07-01,Affiliate,France,Europe,205.51,3
+2026-07-01,Affiliate,India,Asia Pacific,121.79,2
+2026-07-01,Affiliate,Australia,Asia Pacific,73.2,1
+2026-07-01,Affiliate,Brazil,Latin America,180.26,3
+2026-07-01,Affiliate,Japan,Asia Pacific,183.04,3
+2026-07-01,Affiliate,United Arab Emirates,Middle East,73.83,1
+2026-08-01,Paid Search,United States,North America,3401.99,30
+2026-08-01,Paid Search,Canada,North America,837.88,7
+2026-08-01,Paid Search,United Kingdom,Europe,1542.17,13
+2026-08-01,Paid Search,Germany,Europe,292.96,3
+2026-08-01,Paid Search,France,Europe,1237.43,11
+2026-08-01,Paid Search,India,Asia Pacific,1943.07,16
+2026-08-01,Paid Search,Australia,Asia Pacific,535.88,4
+2026-08-01,Paid Search,Brazil,Latin America,1179.25,10
+2026-08-01,Paid Search,Japan,Asia Pacific,575.88,5
+2026-08-01,Paid Search,United Arab Emirates,Middle East,287.87,3
+2026-08-01,Paid Social,United States,North America,1671.5,16
+2026-08-01,Paid Social,Canada,North America,443.76,4
+2026-08-01,Paid Social,United Kingdom,Europe,429.29,4
+2026-08-01,Paid Social,Germany,Europe,914.05,9
+2026-08-01,Paid Social,France,Europe,630.19,6
+2026-08-01,Paid Social,India,Asia Pacific,232.7,2
+2026-08-01,Paid Social,Australia,Asia Pacific,120.67,1
+2026-08-01,Paid Social,Brazil,Latin America,651.75,6
+2026-08-01,Paid Social,Japan,Asia Pacific,668.03,8
+2026-08-01,Paid Social,United Arab Emirates,Middle East,329.62,3
+2026-08-01,Organic Search,United States,North America,283.13,20
+2026-08-01,Organic Search,Canada,North America,122.4,7
+2026-08-01,Organic Search,United Kingdom,Europe,92.23,6
+2026-08-01,Organic Search,Germany,Europe,77.37,5
+2026-08-01,Organic Search,France,Europe,80.79,6
+2026-08-01,Organic Search,India,Asia Pacific,121.28,9
+2026-08-01,Organic Search,Australia,Asia Pacific,109.7,7
+2026-08-01,Organic Search,Brazil,Latin America,71.57,5
+2026-08-01,Organic Search,Japan,Asia Pacific,45.92,3
+2026-08-01,Organic Search,United Arab Emirates,Middle East,74.85,5
+2026-08-01,Email,United States,North America,43.68,3
+2026-08-01,Email,Canada,North America,16.12,1
+2026-08-01,Email,United Kingdom,Europe,40.79,2
+2026-08-01,Email,Germany,Europe,0.0,0
+2026-08-01,Email,France,Europe,37.61,2
+2026-08-01,Email,India,Asia Pacific,73.6,4
+2026-08-01,Email,Australia,Asia Pacific,39.4,2
+2026-08-01,Email,Brazil,Latin America,18.6,1
+2026-08-01,Email,Japan,Asia Pacific,66.65,4
+2026-08-01,Email,United Arab Emirates,Middle East,33.5,2
+2026-08-01,Referral,United States,North America,550.88,15
+2026-08-01,Referral,Canada,North America,168.06,5
+2026-08-01,Referral,United Kingdom,Europe,218.94,6
+2026-08-01,Referral,Germany,Europe,199.37,6
+2026-08-01,Referral,France,Europe,32.85,1
+2026-08-01,Referral,India,Asia Pacific,213.09,7
+2026-08-01,Referral,Australia,Asia Pacific,174.67,5
+2026-08-01,Referral,Brazil,Latin America,220.04,6
+2026-08-01,Referral,Japan,Asia Pacific,72.72,2
+2026-08-01,Referral,United Arab Emirates,Middle East,113.49,4
+2026-08-01,Affiliate,United States,North America,1087.9,16
+2026-08-01,Affiliate,Canada,North America,202.62,3
+2026-08-01,Affiliate,United Kingdom,Europe,60.55,1
+2026-08-01,Affiliate,Germany,Europe,206.56,3
+2026-08-01,Affiliate,France,Europe,66.16,1
+2026-08-01,Affiliate,India,Asia Pacific,217.98,3
+2026-08-01,Affiliate,Australia,Asia Pacific,258.23,4
+2026-08-01,Affiliate,Brazil,Latin America,138.16,2
+2026-08-01,Affiliate,Japan,Asia Pacific,63.26,1
+2026-08-01,Affiliate,United Arab Emirates,Middle East,127.68,2
+2026-09-01,Paid Search,United States,North America,3960.83,32
+2026-09-01,Paid Search,Canada,North America,1146.52,11
+2026-09-01,Paid Search,United Kingdom,Europe,1077.5,9
+2026-09-01,Paid Search,Germany,Europe,839.22,8
+2026-09-01,Paid Search,France,Europe,632.92,5
+2026-09-01,Paid Search,India,Asia Pacific,1152.52,9
+2026-09-01,Paid Search,Australia,Asia Pacific,117.85,1
+2026-09-01,Paid Search,Brazil,Latin America,512.78,4
+2026-09-01,Paid Search,Japan,Asia Pacific,1179.5,12
+2026-09-01,Paid Search,United Arab Emirates,Middle East,652.16,6
+2026-09-01,Paid Social,United States,North America,2010.34,19
+2026-09-01,Paid Social,Canada,North America,1049.4,8
+2026-09-01,Paid Social,United Kingdom,Europe,878.95,8
+2026-09-01,Paid Social,Germany,Europe,421.0,5
+2026-09-01,Paid Social,France,Europe,105.43,1
+2026-09-01,Paid Social,India,Asia Pacific,963.84,10
+2026-09-01,Paid Social,Australia,Asia Pacific,686.55,6
+2026-09-01,Paid Social,Brazil,Latin America,445.99,4
+2026-09-01,Paid Social,Japan,Asia Pacific,600.54,6
+2026-09-01,Paid Social,United Arab Emirates,Middle East,201.45,2
+2026-09-01,Organic Search,United States,North America,364.17,25
+2026-09-01,Organic Search,Canada,North America,162.48,11
+2026-09-01,Organic Search,United Kingdom,Europe,81.83,6
+2026-09-01,Organic Search,Germany,Europe,130.71,10
+2026-09-01,Organic Search,France,Europe,85.81,7
+2026-09-01,Organic Search,India,Asia Pacific,151.99,13
+2026-09-01,Organic Search,Australia,Asia Pacific,81.49,5
+2026-09-01,Organic Search,Brazil,Latin America,56.24,4
+2026-09-01,Organic Search,Japan,Asia Pacific,98.17,7
+2026-09-01,Organic Search,United Arab Emirates,Middle East,45.06,3
+2026-09-01,Email,United States,North America,229.58,11
+2026-09-01,Email,Canada,North America,75.71,4
+2026-09-01,Email,United Kingdom,Europe,53.21,3
+2026-09-01,Email,Germany,Europe,18.29,1
+2026-09-01,Email,France,Europe,0.0,0
+2026-09-01,Email,India,Asia Pacific,17.71,1
+2026-09-01,Email,Australia,Asia Pacific,19.93,1
+2026-09-01,Email,Brazil,Latin America,37.83,2
+2026-09-01,Email,Japan,Asia Pacific,17.31,1
+2026-09-01,Email,United Arab Emirates,Middle East,15.13,1
+2026-09-01,Referral,United States,North America,579.98,20
+2026-09-01,Referral,Canada,North America,156.81,5
+2026-09-01,Referral,United Kingdom,Europe,438.78,11
+2026-09-01,Referral,Germany,Europe,208.82,6
+2026-09-01,Referral,France,Europe,32.62,1
+2026-09-01,Referral,India,Asia Pacific,117.29,3
+2026-09-01,Referral,Australia,Asia Pacific,200.14,6
+2026-09-01,Referral,Brazil,Latin America,142.92,4
+2026-09-01,Referral,Japan,Asia Pacific,0.0,0
+2026-09-01,Referral,United Arab Emirates,Middle East,116.99,3
+2026-09-01,Affiliate,United States,North America,532.46,7
+2026-09-01,Affiliate,Canada,North America,237.38,5
+2026-09-01,Affiliate,United Kingdom,Europe,325.26,5
+2026-09-01,Affiliate,Germany,Europe,375.89,5
+2026-09-01,Affiliate,France,Europe,56.88,1
+2026-09-01,Affiliate,India,Asia Pacific,268.02,4
+2026-09-01,Affiliate,Australia,Asia Pacific,388.79,6
+2026-09-01,Affiliate,Brazil,Latin America,269.22,4
+2026-09-01,Affiliate,Japan,Asia Pacific,433.68,7
+2026-09-01,Affiliate,United Arab Emirates,Middle East,455.05,7
+2026-10-01,Paid Search,United States,North America,4777.09,52
+2026-10-01,Paid Search,Canada,North America,1350.43,11
+2026-10-01,Paid Search,United Kingdom,Europe,1715.03,14
+2026-10-01,Paid Search,Germany,Europe,1484.93,11
+2026-10-01,Paid Search,France,Europe,612.78,5
+2026-10-01,Paid Search,India,Asia Pacific,1298.7,11
+2026-10-01,Paid Search,Australia,Asia Pacific,526.95,4
+2026-10-01,Paid Search,Brazil,Latin America,387.92,4
+2026-10-01,Paid Search,Japan,Asia Pacific,950.5,8
+2026-10-01,Paid Search,United Arab Emirates,Middle East,282.46,2
+2026-10-01,Paid Social,United States,North America,3782.37,32
+2026-10-01,Paid Social,Canada,North America,886.07,9
+2026-10-01,Paid Social,United Kingdom,Europe,1378.72,12
+2026-10-01,Paid Social,Germany,Europe,863.52,7
+2026-10-01,Paid Social,France,Europe,408.55,3
+2026-10-01,Paid Social,India,Asia Pacific,368.09,3
+2026-10-01,Paid Social,Australia,Asia Pacific,364.15,4
+2026-10-01,Paid Social,Brazil,Latin America,369.31,3
+2026-10-01,Paid Social,Japan,Asia Pacific,463.84,5
+2026-10-01,Paid Social,United Arab Emirates,Middle East,434.78,4
+2026-10-01,Organic Search,United States,North America,490.58,35
+2026-10-01,Organic Search,Canada,North America,162.06,13
+2026-10-01,Organic Search,United Kingdom,Europe,150.54,10
+2026-10-01,Organic Search,Germany,Europe,149.54,11
+2026-10-01,Organic Search,France,Europe,56.52,4
+2026-10-01,Organic Search,India,Asia Pacific,223.27,13
+2026-10-01,Organic Search,Australia,Asia Pacific,42.74,3
+2026-10-01,Organic Search,Brazil,Latin America,124.11,8
+2026-10-01,Organic Search,Japan,Asia Pacific,76.41,5
+2026-10-01,Organic Search,United Arab Emirates,Middle East,49.74,3
+2026-10-01,Email,United States,North America,219.54,12
+2026-10-01,Email,Canada,North America,78.59,5
+2026-10-01,Email,United Kingdom,Europe,141.46,8
+2026-10-01,Email,Germany,Europe,77.97,4
+2026-10-01,Email,France,Europe,90.82,5
+2026-10-01,Email,India,Asia Pacific,36.21,2
+2026-10-01,Email,Australia,Asia Pacific,0.0,0
+2026-10-01,Email,Brazil,Latin America,52.4,3
+2026-10-01,Email,Japan,Asia Pacific,35.71,2
+2026-10-01,Email,United Arab Emirates,Middle East,15.69,1
+2026-10-01,Referral,United States,North America,1152.12,31
+2026-10-01,Referral,Canada,North America,199.75,6
+2026-10-01,Referral,United Kingdom,Europe,158.71,6
+2026-10-01,Referral,Germany,Europe,183.66,6
+2026-10-01,Referral,France,Europe,71.0,2
+2026-10-01,Referral,India,Asia Pacific,207.81,7
+2026-10-01,Referral,Australia,Asia Pacific,139.95,4
+2026-10-01,Referral,Brazil,Latin America,138.49,4
+2026-10-01,Referral,Japan,Asia Pacific,94.09,3
+2026-10-01,Referral,United Arab Emirates,Middle East,109.07,3
+2026-10-01,Affiliate,United States,North America,1069.98,19
+2026-10-01,Affiliate,Canada,North America,171.29,3
+2026-10-01,Affiliate,United Kingdom,Europe,372.53,5
+2026-10-01,Affiliate,Germany,Europe,203.14,3
+2026-10-01,Affiliate,France,Europe,125.91,2
+2026-10-01,Affiliate,India,Asia Pacific,63.42,1
+2026-10-01,Affiliate,Australia,Asia Pacific,66.19,1
+2026-10-01,Affiliate,Brazil,Latin America,180.27,3
+2026-10-01,Affiliate,Japan,Asia Pacific,320.98,4
+2026-10-01,Affiliate,United Arab Emirates,Middle East,73.14,1
+2026-11-01,Paid Search,United States,North America,8649.62,62
+2026-11-01,Paid Search,Canada,North America,1345.85,10
+2026-11-01,Paid Search,United Kingdom,Europe,3104.61,20
+2026-11-01,Paid Search,Germany,Europe,1662.56,11
+2026-11-01,Paid Search,France,Europe,997.58,7
+2026-11-01,Paid Search,India,Asia Pacific,2447.42,15
+2026-11-01,Paid Search,Australia,Asia Pacific,1962.11,12
+2026-11-01,Paid Search,Brazil,Latin America,2543.19,17
+2026-11-01,Paid Search,Japan,Asia Pacific,2398.47,16
+2026-11-01,Paid Search,United Arab Emirates,Middle East,817.39,5
+2026-11-01,Paid Social,United States,North America,6396.52,47
+2026-11-01,Paid Social,Canada,North America,1595.9,11
+2026-11-01,Paid Social,United Kingdom,Europe,729.19,6
+2026-11-01,Paid Social,Germany,Europe,1058.31,7
+2026-11-01,Paid Social,France,Europe,1188.33,7
+2026-11-01,Paid Social,India,Asia Pacific,1422.01,11
+2026-11-01,Paid Social,Australia,Asia Pacific,1665.27,11
+2026-11-01,Paid Social,Brazil,Latin America,1115.26,8
+2026-11-01,Paid Social,Japan,Asia Pacific,946.86,7
+2026-11-01,Paid Social,United Arab Emirates,Middle East,1053.89,7
+2026-11-01,Organic Search,United States,North America,663.59,43
+2026-11-01,Organic Search,Canada,North America,165.44,13
+2026-11-01,Organic Search,United Kingdom,Europe,47.19,3
+2026-11-01,Organic Search,Germany,Europe,124.39,10
+2026-11-01,Organic Search,France,Europe,112.65,8
+2026-11-01,Organic Search,India,Asia Pacific,123.82,10
+2026-11-01,Organic Search,Australia,Asia Pacific,158.55,12
+2026-11-01,Organic Search,Brazil,Latin America,154.15,10
+2026-11-01,Organic Search,Japan,Asia Pacific,102.84,7
+2026-11-01,Organic Search,United Arab Emirates,Middle East,29.06,2
+2026-11-01,Email,United States,North America,247.37,18
+2026-11-01,Email,Canada,North America,125.58,6
+2026-11-01,Email,United Kingdom,Europe,157.55,8
+2026-11-01,Email,Germany,Europe,82.65,5
+2026-11-01,Email,France,Europe,74.57,4
+2026-11-01,Email,India,Asia Pacific,34.19,2
+2026-11-01,Email,Australia,Asia Pacific,62.62,3
+2026-11-01,Email,Brazil,Latin America,61.82,4
+2026-11-01,Email,Japan,Asia Pacific,39.44,2
+2026-11-01,Email,United Arab Emirates,Middle East,63.85,3
+2026-11-01,Referral,United States,North America,1246.06,31
+2026-11-01,Referral,Canada,North America,310.38,9
+2026-11-01,Referral,United Kingdom,Europe,346.79,11
+2026-11-01,Referral,Germany,Europe,339.53,9
+2026-11-01,Referral,France,Europe,208.65,6
+2026-11-01,Referral,India,Asia Pacific,374.39,11
+2026-11-01,Referral,Australia,Asia Pacific,191.31,5
+2026-11-01,Referral,Brazil,Latin America,156.62,5
+2026-11-01,Referral,Japan,Asia Pacific,213.36,7
+2026-11-01,Referral,United Arab Emirates,Middle East,275.82,9
+2026-11-01,Affiliate,United States,North America,1555.23,24
+2026-11-01,Affiliate,Canada,North America,332.96,5
+2026-11-01,Affiliate,United Kingdom,Europe,280.3,4
+2026-11-01,Affiliate,Germany,Europe,182.33,3
+2026-11-01,Affiliate,France,Europe,444.22,6
+2026-11-01,Affiliate,India,Asia Pacific,61.56,1
+2026-11-01,Affiliate,Australia,Asia Pacific,342.27,5
+2026-11-01,Affiliate,Brazil,Latin America,665.68,9
+2026-11-01,Affiliate,Japan,Asia Pacific,405.13,6
+2026-11-01,Affiliate,United Arab Emirates,Middle East,132.55,2
